@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 627 >>
+stream
+BT /F2 22 Tf 72 760 Td (Furrow) Tj ET
+BT /F1 11 Tf 72 736 Td (Sample document) Tj ET
+BT /F1 11 Tf 72 690 Td (This PDF stands in for every statement, receipt, certificate and contract) Tj ET
+BT /F1 11 Tf 72 674 Td (that the Furrow template links to. Each download link points here, so the) Tj ET
+BT /F1 11 Tf 72 658 Td (demo hands you a real file instead of an empty link.) Tj ET
+BT /F1 11 Tf 72 626 Td (To use your own documents, replace assets/files/sample-document.pdf, or) Tj ET
+BT /F1 11 Tf 72 610 Td (change the href and download attributes on each link in the HTML.) Tj ET
+0.086 0.318 0.227 RG 1.5 w 72 716 m 523 716 l S
+endstream
+endobj
+7 0 obj
+<< /Title (Furrow sample document) /Producer (Furrow) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+0000001073 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+1145
+%%EOF
