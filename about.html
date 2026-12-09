@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="en">
+  
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="assets/img/brand/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
+    <meta name="theme-color" content="#16513a">
+    <title>About &mdash; Furrow</title>
+    <meta
+      name="description"
+      content="Why Furrow puts the working capital in before the seed goes down, who audits the plots, and the four practices we took out of the business."
+    >
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&amp;family=Caveat:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    >
+
+    <!-- Styles: vendor first, then theme -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <!-- Preloader ========================================================= -->
+    <div class="preloader" id="preloader" role="status" aria-label="Loading">
+      <div class="preloader__inner">
+        <img
+          class="preloader__mark"
+          src="assets/img/brand/brand-mark.png"
+          alt=""
+          aria-hidden="true"
+        >
+        <span class="preloader__bar"><i></i></span>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- PARTIAL: header — shared by every page. See README.txt -->
+    <header class="site-header" id="siteHeader">
+      <!-- Tier 1 · live tape -->
+      <div class="header__rail">
+        <div class="container rail__inner">
+          <span class="rail__label">
+            <span class="rail__beacon" aria-hidden="true"></span>
+            Season 2026 board
+          </span>
+
+          <div class="tape" role="group" aria-label="Live plot activity">
+            <div class="tape__track">
+              <!-- set A -->
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0417</span
+                ><span class="tape__crop">Maize &middot; Nakuru</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>68%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0431</span
+                ><span class="tape__crop">Sesame &middot; Amreli</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>34%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0428</span
+                ><span class="tape__crop">Coffee &middot; L&acirc;m &#272;&#7891;ng</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>92%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0402</span
+                ><span class="tape__crop">Wheat &middot; Ca&ntilde;uelas</span>
+                <span class="tape__val tape__val--soil">Growing &middot; month 4/12</span>
+              </a>
+              <a class="tape__item" href="plot-detail.html">
+                <span class="tape__id">AV&ndash;0388</span
+                ><span class="tape__crop">Groundnut &middot; Kano</span>
+                <span class="tape__val">Paid out 12.1% net</span>
+              </a>
+              <span class="tape__item">
+                <span class="tape__crop">Next payout</span>
+                <span class="tape__val tape__val--soil">AV&ndash;0396 &middot; in 18 days</span>
+              </span>
+
+              <!-- set B · duplicate, for a seamless loop (aria-hidden) -->
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0417</span
+                ><span class="tape__crop">Maize &middot; Nakuru</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>68%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0431</span
+                ><span class="tape__crop">Sesame &middot; Amreli</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>34%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0428</span
+                ><span class="tape__crop">Coffee &middot; L&acirc;m &#272;&#7891;ng</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>92%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0402</span
+                ><span class="tape__crop">Wheat &middot; Ca&ntilde;uelas</span>
+                <span class="tape__val tape__val--soil">Growing &middot; month 4/12</span>
+              </a>
+              <a class="tape__item" href="plot-detail.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0388</span
+                ><span class="tape__crop">Groundnut &middot; Kano</span>
+                <span class="tape__val">Paid out 12.1% net</span>
+              </a>
+              <span class="tape__item" aria-hidden="true">
+                <span class="tape__crop">Next payout</span>
+                <span class="tape__val tape__val--soil">AV&ndash;0396 &middot; in 18 days</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="rail__aside">
+            <a class="rail__link" href="track-record.html">Track record</a>
+
+            <div class="dropdown rail__menu">
+              <button
+                class="rail__link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false"
+                aria-label="Change currency"
+              >
+                <span data-currency-label>USD</span>
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <ul class="dropdown-menu rail__dropdown">
+                <li>
+                  <button class="rail__opt" type="button" data-currency="USD">
+                    USD &middot; US Dollar
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="EUR">
+                    EUR &middot; Euro
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="GBP">
+                    GBP &middot; Pound Sterling
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="KES">
+                    KES &middot; Kenyan Shilling
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="INR">
+                    INR &middot; Indian Rupee
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <div class="dropdown rail__menu">
+              <button
+                class="rail__link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false"
+              >
+                Help
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end rail__dropdown">
+                <li><a class="rail__opt" href="index.html#faq">Frequently asked questions</a></li>
+                <li><a class="rail__opt" href="index.html#how">How it works</a></li>
+                <li><a class="rail__opt" href="index.html#risk">Returns &amp; risk</a></li>
+                <li><a class="rail__opt" href="index.html#fees">Fee model</a></li>
+                <li><a class="rail__opt" href="contact.html">Contact us</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier 2 · navbar -->
+      <div class="header__bar">
+        <nav class="navbar navbar-expand-xl" aria-label="Primary">
+          <div class="container">
+            <a class="navbar-brand brand" href="index.html" aria-label="Furrow — home">
+              <img
+                class="brand__mark"
+                src="assets/img/brand/brand-mark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <img
+                class="brand__logo"
+                src="assets/img/brand/logo-furrow.png"
+                alt="Furrow"
+                width="301"
+                height="58"
+              >
+            </a>
+
+            <div class="collapse navbar-collapse" id="primaryNav">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="about.html" aria-current="page">About</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="plots.html"
+                    >Open plots <span class="nav__count">14</span></a
+                  >
+                </li>
+
+                <li class="nav-item dropdown">
+                  <button
+                    class="nav-link dropdown-toggle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    data-bs-display="static"
+                    aria-expanded="false"
+                  >
+                    Pages
+                    <i class="nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+                  </button>
+                  <div class="dropdown-menu nav__menu nav__panel nav__panel--pages">
+                    <div class="nav__col">
+                      <span class="nav__group">Site</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="plot-detail.html">Plot detail</a></li>
+                        <li><a class="nav__opt" href="track-record.html">Track record</a></li>
+                        <li><a class="nav__opt" href="closed-seasons.html">Closed seasons</a></li>
+                        <li><a class="nav__opt" href="blog-detail.html">Blog post</a></li>
+                        <li><a class="nav__opt" href="contact.html">Contact</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Account</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="signin.html">Sign in</a></li>
+                        <li><a class="nav__opt" href="signup.html">Sign up</a></li>
+                        <li><a class="nav__opt" href="forgot-password.html">Forgot password</a></li>
+                        <li><a class="nav__opt" href="reset-password.html">Reset password</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Legal</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="terms.html">Terms of use</a></li>
+                        <li><a class="nav__opt" href="privacy.html">Privacy</a></li>
+                        <li><a class="nav__opt" href="cookies.html">Cookies</a></li>
+                        <li><a class="nav__opt" href="risk-statement.html">Risk statement</a></li>
+                        <li><a class="nav__opt" href="complaints.html">Complaints</a></li>
+                        <li><a class="nav__opt" href="404.html">404</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="blog.html">Blog</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                  <button
+                    class="nav-link dropdown-toggle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    data-bs-display="static"
+                    aria-expanded="false"
+                  >
+                    Dashboard
+                    <i class="nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+                  </button>
+                  <div class="dropdown-menu nav__menu nav__panel nav__panel--dash">
+                    <div class="nav__col">
+                      <span class="nav__group">Money</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="dashboard.html">Overview</a></li>
+                        <li><a class="nav__opt" href="my-plots.html">My plots</a></li>
+                        <li><a class="nav__opt" href="plot-position.html">Plot position</a></li>
+                        <li><a class="nav__opt" href="invest.html">Invest</a></li>
+                        <li><a class="nav__opt" href="watchlist.html">Watchlist</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Wallet</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="transactions.html">Transactions</a></li>
+                        <li><a class="nav__opt" href="deposit.html">Deposit</a></li>
+                        <li><a class="nav__opt" href="withdraw.html">Withdraw</a></li>
+                        <li><a class="nav__opt" href="payment-methods.html">Payment methods</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Reports</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="field-reports.html">Field reports</a></li>
+                        <li><a class="nav__opt" href="statements.html">Statements &amp; tax</a></li>
+                      </ul>
+                      <span class="nav__group">Support</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="tickets.html">Support tickets</a></li>
+                        <li><a class="nav__opt" href="ticket.html">Ticket detail</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Account</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="profile.html">Profile</a></li>
+                        <li><a class="nav__opt" href="security.html">Security</a></li>
+                        <li><a class="nav__opt" href="kyc.html">Verification</a></li>
+                        <li><a class="nav__opt" href="notifications.html">Notifications</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="nav__mobile-actions">
+                <a class="btn btn-outline-light" href="signin.html"
+                  >Sign in<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+                <a class="btn btn-sprout" href="plots.html"
+                  >Browse open plots<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="bar__actions">
+              <a class="bar__signin" href="signin.html">Sign in</a>
+              <a class="btn btn-sprout btn-sm" href="plots.html"
+                >Browse open plots<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+              ></a>
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#primaryNav"
+                aria-controls="primaryNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+              </button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- /PARTIAL: header -->
+
+    <main id="main">
+      <!-- Masthead ========================================================== -->
+      <section class="pmast">
+        <div class="container">
+          <span class="status">
+            <span class="status__state">
+              <i class="ri-information-line" aria-hidden="true"></i>
+              About
+            </span>
+            <span class="status__when">Since 2021 &middot; <b>11</b> countries</span>
+          </span>
+
+          <h1>We started because a buyer walked away after harvest.</h1>
+          <p class="pmast__where">
+            Furrow exists to put the money in before the seed goes down, and to make sure the buyer
+            has already signed when it does.
+          </p>
+
+          <div class="pmast__foot">
+            <nav class="crumbs" aria-label="Breadcrumb">
+              <a class="crumbs__home" href="index.html" aria-label="Home">
+                <i class="ri-home-4-line" aria-hidden="true"></i>
+              </a>
+              <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+              <b>About</b>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- The story ========================================================= -->
+      <section class="section section--canvas">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-dark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">About Furrow</span>
+              <h2>Who is making these promises.</h2>
+              <p>
+                Everything above only means something if you know who holds the money and who signs
+                off on a plot before it is listed.
+              </p>
+            </div>
+          </div>
+
+          <div class="row about" id="aboutBlock">
+            <div class="col-12 col-lg-5">
+              <div class="about__media">
+                <!-- optional photo — 404s away to the drawn panel -->
+                <img
+                  class="about__photo"
+                  id="aboutPhoto"
+                  alt=""
+                  aria-hidden="true"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/img/about-team.jpg"
+                >
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-7">
+              <div class="about__body">
+                <p class="about__lede">
+                  We started in 2021 with four plots in Nakuru County and one constraint: no listing
+                  goes live without a buyer already signed.
+                </p>
+
+                <p>
+                  It came from watching the alternative. Growers with good land were borrowing at
+                  24% against a crop they had not planted, then selling into whatever price harvest
+                  happened to offer.
+                </p>
+
+                <p>
+                  So we do the unglamorous part first: soil samples, water rights, three seasons of
+                  history. Only then does a listing open, which is why we source far more plots than
+                  we publish.
+                </p>
+
+                <div class="tline">
+                  <div class="tline__item">
+                    <span class="tline__year">2021</span>
+                    <h3>Four plots, one county</h3>
+                    <p>Founded in Nairobi. First season funded by 63 investors.</p>
+                  </div>
+                  <div class="tline__item">
+                    <span class="tline__year">2023</span>
+                    <h3>Offtake network</h3>
+                    <p>Standing agreements with 14 mills and processors.</p>
+                  </div>
+                  <div class="tline__item tline__item--now">
+                    <span class="tline__year">2026</span>
+                    <h3>Eleven countries</h3>
+                    <p>19 field officers. 14 plots open this season.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 g-xl-0 arrange">
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="arrange__cell">
+                <div class="arrange__inner">
+                  <span class="arrange__icon"><i class="ri-lock-line" aria-hidden="true"></i></span>
+                  <dl class="arrange__pair">
+                    <dt>Before funding</dt>
+                    <dd>Segregated escrow</dd>
+                  </dl>
+                  <p>Held by a licensed third party, not by Furrow.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="arrange__cell arrange__cell--lift">
+                <div class="arrange__inner">
+                  <span class="arrange__icon"
+                    ><i class="ri-user-follow-line" aria-hidden="true"></i
+                  ></span>
+                  <dl class="arrange__pair">
+                    <dt>Verification</dt>
+                    <dd>19 field officers</dd>
+                  </dl>
+                  <p>Salaried, not commissioned &mdash; they are not paid to list plots.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="arrange__cell">
+                <div class="arrange__inner">
+                  <span class="arrange__icon"
+                    ><i class="ri-file-check-line" aria-hidden="true"></i
+                  ></span>
+                  <dl class="arrange__pair">
+                    <dt>Audit</dt>
+                    <dd>Annual, independent</dd>
+                  </dl>
+                  <p>Escrow flows and season records reviewed every year.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="arrange__cell arrange__cell--solid">
+                <div class="arrange__inner">
+                  <span class="arrange__icon"
+                    ><i class="ri-percent-line" aria-hidden="true"></i
+                  ></span>
+                  <dl class="arrange__pair">
+                    <dt>Our revenue</dt>
+                    <dd>12% of profit</dd>
+                  </dl>
+                  <p>No entry fee, no management fee. A flat season pays us nothing.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- The limits ======================================================== -->
+      <section class="section">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-dark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">The limits</span>
+              <h2>Four things we took out.</h2>
+              <p>
+                Most of what makes this work is what is missing from it. Each of these was a normal
+                way to run the business, and each one is gone.
+              </p>
+            </div>
+          </div>
+
+          <div class="lims">
+            <div class="lim" data-lim>
+              <span class="lim__n">01</span>
+              <span class="lim__no">Pooled funds</span>
+              <i class="lim__arrow ri-arrow-right-line" aria-hidden="true"></i>
+              <div class="lim__yes">
+                <b>One named plot</b>
+                <p>
+                  Every commitment goes to a single plot with a single grower. There is no fund, no
+                  basket, and nothing is moved between them.
+                </p>
+              </div>
+            </div>
+
+            <div class="lim" data-lim>
+              <span class="lim__n">02</span>
+              <span class="lim__no">Automatic reinvestment</span>
+              <i class="lim__arrow ri-arrow-right-line" aria-hidden="true"></i>
+              <div class="lim__yes">
+                <b>Your money waits</b>
+                <p>
+                  A payout lands in your balance and stays there until you pick the next plot
+                  yourself.
+                </p>
+              </div>
+            </div>
+
+            <div class="lim" data-lim>
+              <span class="lim__n">03</span>
+              <span class="lim__no">Investment advice</span>
+              <i class="lim__arrow ri-arrow-right-line" aria-hidden="true"></i>
+              <div class="lim__yes">
+                <b>The audit, verbatim</b>
+                <p>
+                  We will tell you what the agronomist found and what the contract says. Whether to
+                  fund it is your decision, not ours.
+                </p>
+              </div>
+            </div>
+
+            <div class="lim" data-lim>
+              <span class="lim__n">04</span>
+              <span class="lim__no">Quiet failures</span>
+              <i class="lim__arrow ri-arrow-right-line" aria-hidden="true"></i>
+              <div class="lim__yes">
+                <b>Reported the month it turns</b>
+                <p>
+                  Two plots have run over term. Both are in the record above, and both were reported
+                  while the season was still running.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- The people ======================================================== -->
+      <section class="section section--canvas">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-dark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">The people</span>
+              <h2>Everyone here has stood in a field.</h2>
+              <p>
+                Four of us, three field offices, and an external auditor who does not report to any
+                of them.
+              </p>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-sm-6 col-xl-3">
+              <article class="omem">
+                <span class="omem__ph">
+                  <img
+                    src="assets/img/team-1.jpg"
+                    alt="Joseph Mwangi with an onion harvest"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </span>
+                <h3 class="omem__name"><b>Joseph Mwangi</b><em>Grower relations</em></h3>
+                <small>Nakuru, Kenya</small>
+                <p>
+                  Nine seasons on his own land before he helped build this. Vets every grower who
+                  applies, and turns most of them down.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+              <article class="omem">
+                <span class="omem__ph">
+                  <img
+                    src="assets/img/team-2.jpg"
+                    alt="Grace Achieng running soil and seed tests in the laboratory"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </span>
+                <h3 class="omem__name"><b>Grace Achieng</b><em>Agronomy</em></h3>
+                <small>Kisumu, Kenya</small>
+                <p>
+                  Soil scientist. Runs the samples, writes the audits, and signs off before anything
+                  is allowed to list.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+              <article class="omem">
+                <span class="omem__ph">
+                  <img
+                    src="assets/img/team-3.jpg"
+                    alt="Daniel Okoye with livestock on a partner farm"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </span>
+                <h3 class="omem__name"><b>Daniel Okoye</b><em>Offtake</em></h3>
+                <small>Lagos, Nigeria</small>
+                <p>
+                  Negotiates the floor prices. Has refused to list eleven plots for want of a signed
+                  buyer.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+              <article class="omem">
+                <span class="omem__ph">
+                  <img
+                    src="assets/img/team-4.jpg"
+                    alt="Amina Yusuf inspecting a maize crop in the field"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </span>
+                <h3 class="omem__name"><b>Amina Yusuf</b><em>Field verification</em></h3>
+                <small>Kano, Nigeria</small>
+                <p>
+                  Visits every plot before it lists and again mid-season. Signs the boundary, the
+                  water rights and the grower stake.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact =========================================================== -->
+      <section class="section section--canvas cband">
+        <div class="container">
+          <div class="row g-5 align-items-stretch">
+            <div class="col-12 col-lg-7">
+              <div class="sec-head">
+                <div class="sec-head__index">
+                  <img
+                    class="sec-head__mark"
+                    src="assets/img/brand/sec-mark-dark.png"
+                    alt=""
+                    aria-hidden="true"
+                  >
+                  <span class="sec-head__rule"></span>
+                </div>
+                <div class="sec-head__body">
+                  <span class="eyebrow">Talk to us</span>
+                  <h2>Ask before you fund.</h2>
+                  <p>Answered by whoever audited the plot, usually within a day.</p>
+                </div>
+              </div>
+
+              <form class="cform" id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-12 col-sm-6">
+                    <div class="fl">
+                      <input id="cname" type="text" autocomplete="name" placeholder=" " data-req>
+                      <label class="fl__label" for="cname">Your name</label>
+                      <span class="fl__err">Please tell us your name.</span>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <div class="fl">
+                      <input
+                        id="cmail"
+                        type="email"
+                        autocomplete="email"
+                        placeholder=" "
+                        data-req
+                        data-email
+                      >
+                      <label class="fl__label" for="cmail">Email</label>
+                      <span class="fl__err">That email does not look right.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="fl">
+                  <input id="cplot" type="text" placeholder=" ">
+                  <label class="fl__label" for="cplot">Plot reference (optional)</label>
+                </div>
+
+                <div class="fl">
+                  <textarea id="cmsg" placeholder=" " data-req data-min="12"></textarea>
+                  <label class="fl__label" for="cmsg">Your question</label>
+                  <span class="fl__err">Please write a little more so we can help.</span>
+                </div>
+
+                <div class="cform__send">
+                  <button class="btn btn-field" type="submit">
+                    Send question
+                    <i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i>
+                  </button>
+                  <small>Answered within one working day.</small>
+                </div>
+              </form>
+
+              <div class="cdone" data-form-done>
+                <i class="ri-check-line" aria-hidden="true"></i>
+                <div>
+                  <b>Question received.</b>
+                  <p>We will reply by email. Reference <b data-form-ref>AV-MSG-4417</b>.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-5">
+              <figure class="cphoto">
+                <img
+                  src="assets/img/contact-team.jpg"
+                  alt="The support team at their desks, headsets on"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="addrband">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="desk">
+                <span class="desk__icon"><i class="ri-home-4-line" aria-hidden="true"></i></span>
+                <b>Nairobi</b>
+                <p>Riverside Drive 114, Westlands<br>Nairobi, Kenya</p>
+                <a class="desk__mail" href="https://getpremiumweb.com/cdn-cgi/l/email-protection#c1afa0a8b3aea3a881a7b4b3b3aeb6efa4b9a0acb1ada4"><span class="__cf_email__" data-cfemail="a1cfc0c8d3cec3c8e1c7d4d3d3ced68fc4d9c0ccd1cdc4">[email&#160;protected]</span></a
+                >
+                <span class="desk__sla"
+                  ><i class="ri-arrow-right-s-line" aria-hidden="true"></i>East Africa
+                  operations</span
+                >
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="desk">
+                <span class="desk__icon"><i class="ri-plant-line" aria-hidden="true"></i></span>
+                <b>Lagos</b>
+                <p>27 Glover Road, Ikoyi<br>Lagos, Nigeria</p>
+                <a class="desk__mail" href="https://getpremiumweb.com/cdn-cgi/l/email-protection#ef838e88809caf899a9d9d8098c18a978e829f838a"><span class="__cf_email__" data-cfemail="c4a8a5a3abb784a2b1b6b6abb3eaa1bca5a9b4a8a1">[email&#160;protected]</span></a>
+                <span class="desk__sla"
+                  ><i class="ri-arrow-right-s-line" aria-hidden="true"></i>Offtake and grower
+                  relations</span
+                >
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="desk">
+                <span class="desk__icon"
+                  ><i class="ri-shield-check-line" aria-hidden="true"></i
+                ></span>
+                <b>London</b>
+                <p>38 Finsbury Square<br>London EC2A 1PX</p>
+                <a class="desk__mail" href="https://getpremiumweb.com/cdn-cgi/l/email-protection#335f5c5d575c5d73554641415c441d564b525e435f56"><span class="__cf_email__" data-cfemail="610d0e0f050e0f21071413130e164f0419000c110d04">[email&#160;protected]</span></a>
+                <span class="desk__sla"
+                  ><i class="ri-arrow-right-s-line" aria-hidden="true"></i>Registered office</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- PARTIAL: footer — shared by every page. See README.txt -->
+    <footer class="footer">
+      <!-- Watermark -->
+      <img class="footer__mark" src="assets/img/brand/footer-mark.png" alt="" aria-hidden="true">
+
+      <!-- 1 · Call to action -->
+      <div class="container">
+        <div class="row fcta">
+          <div class="col-12 col-lg">
+            <div class="fcta__eyebrow">
+              <span class="pill pill--live pill--onfield">
+                <span class="pill__dot"></span> 3 plots open
+              </span>
+              <span class="fcta__rule"></span>
+              <span class="eyebrow">Season 2026</span>
+            </div>
+            <h2>Read the audits before you commit a single dollar.</h2>
+            <p>
+              Every listing carries its soil and water report, the signed offtake terms and the
+              grower's full season history. Look at all three, then decide.
+            </p>
+          </div>
+
+          <div class="col-12 col-xl-auto col-lg-4">
+            <div class="fcta__side">
+              <div class="fcta__actions">
+                <a class="btn btn-sprout" href="plots.html">
+                  Browse open plots
+                  <i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i>
+                </a>
+                <a class="btn btn-outline-light" href="index.html#how"
+                  >How it works<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+              <p class="fcta__fine">
+                <span>Minimum $250</span> <i></i> <span>No entry or management fees</span> <i></i>
+                <span>Capital at risk</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 · Directory -->
+      <div class="container">
+        <div class="row fmain">
+          <div class="col-12 col-lg-5 fmain__col fbrand">
+            <a class="brand" href="index.html" aria-label="Furrow — home">
+              <img
+                class="brand__mark"
+                src="assets/img/brand/brand-mark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <img
+                class="brand__logo"
+                src="assets/img/brand/logo-furrow.png"
+                alt="Furrow"
+                width="301"
+                height="58"
+              >
+            </a>
+
+            <p>
+              Retail investors funding single working farm plots, one crop and one season at a time.
+              Operating since 2021 across eleven countries.
+            </p>
+
+            <div class="falert">
+              <div class="falert__field">
+                <i class="falert__icon ri-mail-line" aria-hidden="true"></i>
+                <label class="visually-hidden" for="alertMail"
+                  >Email address for season alerts</label
+                >
+                <input
+                  type="email"
+                  id="alertMail"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                >
+                <button class="falert__go" type="button" aria-label="Subscribe to season alerts">
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg fmain__col">
+            <h3>Invest</h3>
+            <ul>
+              <li>
+                <a href="plots.html">Open plots <span class="fmain__flag">14</span></a>
+              </li>
+              <li><a href="closed-seasons.html">Closed seasons</a></li>
+              <li><a href="index.html#how">How it works</a></li>
+              <li><a href="index.html#risk">Returns &amp; risk</a></li>
+              <li><a href="index.html#fees">Fees</a></li>
+              <li><a href="track-record.html">Track record</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg fmain__col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="index.html#about">About Furrow</a></li>
+              <li><a href="index.html#faq">FAQ</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 · Base -->
+      <div class="container fbase">
+        <p>&copy; 2026,All rights reserved || Designed By<a href="https://www.linkedin.com/in/dev-nayem/">Developer Nayem.</a> </p>
+        <nav aria-label="Legal">
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="risk-statement.html">Risk statement</a>
+          <a href="complaints.html">Complaints</a>
+        </nav>
+        <span class="fbase__note"><i></i> Capital at risk</span>
+      </div>
+    </footer>
+    <!-- /PARTIAL: footer -->
+
+    <!-- Back to top ======================================================= -->
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+      <i class="ri-arrow-up-line" aria-hidden="true"></i>
+    </button>
+
+    <!-- Scripts: vendor first, then theme -->
+    <script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"873af0e69d004b91b2c950371685c397","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="en">
+  
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="assets/img/brand/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
+    <meta name="theme-color" content="#16513a">
+    <title>Dashboard &mdash; Furrow</title>
+    <meta
+      name="description"
+      content="The investor's own view: what is in the ground, when each plot pays out, and every movement on the account."
+    >
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&amp;family=Caveat:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    >
+
+    <!-- Styles: vendor first, then theme -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+
+  <body>
+    <!-- Preloader ========================================================= -->
+    <div class="preloader" id="preloader" role="status" aria-label="Loading">
+      <div class="preloader__inner">
+        <img
+          class="preloader__mark"
+          src="assets/img/brand/brand-mark.png"
+          alt=""
+          aria-hidden="true"
+        >
+        <span class="preloader__bar"><i></i></span>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="shell">
+      <!-- Tier 1 · live tape -->
+      <div class="header__rail">
+        <div class="container rail__inner">
+          <span class="rail__label">
+            <span class="rail__beacon" aria-hidden="true"></span>
+            Season 2026 board
+          </span>
+
+          <div class="tape" role="group" aria-label="Live plot activity">
+            <div class="tape__track">
+              <!-- set A -->
+              <a class="tape__item" href="my-plots.html">
+                <span class="tape__id">AV&ndash;0417</span>
+                <span class="tape__crop">Maize &middot; Nakuru</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>68%</span
+                >
+              </a>
+              <a class="tape__item" href="my-plots.html">
+                <span class="tape__id">AV&ndash;0431</span>
+                <span class="tape__crop">Sesame &middot; Amreli</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>34%</span
+                >
+              </a>
+              <a class="tape__item" href="my-plots.html">
+                <span class="tape__id">AV&ndash;0428</span>
+                <span class="tape__crop">Coffee &middot; L&acirc;m &#272;&#7891;ng</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>92%</span
+                >
+              </a>
+              <a class="tape__item" href="my-plots.html">
+                <span class="tape__id">AV&ndash;0402</span>
+                <span class="tape__crop">Wheat &middot; Ca&ntilde;uelas</span>
+                <span class="tape__val tape__val--soil">Growing &middot; month 4/12</span>
+              </a>
+              <a class="tape__item" href="my-plots.html">
+                <span class="tape__id">AV&ndash;0388</span>
+                <span class="tape__crop">Groundnut &middot; Kano</span>
+                <span class="tape__val tape__val--paid">Paid out 12.1% net</span>
+              </a>
+
+              <!-- set B · duplicate, for a seamless loop (aria-hidden) -->
+              <a class="tape__item" href="my-plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0417</span>
+                <span class="tape__crop">Maize &middot; Nakuru</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>68%</span
+                >
+              </a>
+              <a class="tape__item" href="my-plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0431</span>
+                <span class="tape__crop">Sesame &middot; Amreli</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>34%</span
+                >
+              </a>
+              <a class="tape__item" href="my-plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0428</span>
+                <span class="tape__crop">Coffee &middot; L&acirc;m &#272;&#7891;ng</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>92%</span
+                >
+              </a>
+              <a class="tape__item" href="my-plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0402</span>
+                <span class="tape__crop">Wheat &middot; Ca&ntilde;uelas</span>
+                <span class="tape__val tape__val--soil">Growing &middot; month 4/12</span>
+              </a>
+              <a class="tape__item" href="my-plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0388</span>
+                <span class="tape__crop">Groundnut &middot; Kano</span>
+                <span class="tape__val tape__val--paid">Paid out 12.1% net</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="rail__aside">
+            <a class="rail__link" href="my-plots.html">My plots</a>
+
+            <div class="dropdown rail__menu">
+              <button
+                class="rail__link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false"
+                aria-label="Change currency"
+              >
+                <span data-currency-label>USD</span>
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <ul class="dropdown-menu rail__dropdown">
+                <li>
+                  <button class="rail__opt" type="button" data-currency="USD">
+                    USD &middot; US Dollar
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="EUR">
+                    EUR &middot; Euro
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="GBP">
+                    GBP &middot; Pound Sterling
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="KES">
+                    KES &middot; Kenyan Shilling
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="INR">
+                    INR &middot; Indian Rupee
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <div class="dropdown rail__menu">
+              <button
+                class="rail__link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false"
+              >
+                Help
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end rail__dropdown">
+                <li><a class="rail__opt" href="tickets.html">Support tickets</a></li>
+                <li><a class="rail__opt" href="field-reports.html">Field reports</a></li>
+                <li><a class="rail__opt" href="statements.html">Statements and tax</a></li>
+                <li><a class="rail__opt" href="contact.html">Contact us</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <header class="topbar">
+        <div class="container topbar__inner">
+          <a class="brand" href="index.html" aria-label="Furrow &mdash; home">
+            <img
+              class="brand__mark"
+              src="assets/img/brand/brand-mark.png"
+              alt=""
+              aria-hidden="true"
+            >
+            <img
+              class="brand__logo"
+              src="assets/img/brand/logo-furrow.png"
+              alt="Furrow"
+              width="301"
+              height="58"
+            >
+          </a>
+
+          <button
+            class="topbar__burger"
+            type="button"
+            data-nav
+            aria-expanded="false"
+            aria-controls="sideNav"
+            aria-label="Menu"
+          >
+            <i><span></span></i>
+          </button>
+
+          <!-- Site navigation: the same menu as the public header, desktop only -->
+          <nav class="topbar__nav" aria-label="Site">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="plots.html"
+                  >Open plots <span class="nav__count">14</span></a
+                >
+              </li>
+
+              <li class="nav-item dropdown">
+                <button
+                  class="nav-link dropdown-toggle"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                  data-bs-display="static"
+                  aria-expanded="false"
+                >
+                  Pages
+                  <i class="nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+                </button>
+                <div class="dropdown-menu nav__menu nav__panel nav__panel--pages">
+                  <div class="nav__col">
+                    <span class="nav__group">Site</span>
+                    <ul class="nav__list">
+                      <li><a class="nav__opt" href="plot-detail.html">Plot detail</a></li>
+                      <li><a class="nav__opt" href="track-record.html">Track record</a></li>
+                      <li><a class="nav__opt" href="closed-seasons.html">Closed seasons</a></li>
+                      <li><a class="nav__opt" href="blog-detail.html">Blog post</a></li>
+                      <li><a class="nav__opt" href="contact.html">Contact</a></li>
+                    </ul>
+                  </div>
+                  <div class="nav__col">
+                    <span class="nav__group">Account</span>
+                    <ul class="nav__list">
+                      <li><a class="nav__opt" href="signin.html">Sign in</a></li>
+                      <li><a class="nav__opt" href="signup.html">Sign up</a></li>
+                      <li><a class="nav__opt" href="forgot-password.html">Forgot password</a></li>
+                      <li><a class="nav__opt" href="reset-password.html">Reset password</a></li>
+                    </ul>
+                  </div>
+                  <div class="nav__col">
+                    <span class="nav__group">Legal</span>
+                    <ul class="nav__list">
+                      <li><a class="nav__opt" href="terms.html">Terms of use</a></li>
+                      <li><a class="nav__opt" href="privacy.html">Privacy</a></li>
+                      <li><a class="nav__opt" href="cookies.html">Cookies</a></li>
+                      <li><a class="nav__opt" href="risk-statement.html">Risk statement</a></li>
+                      <li><a class="nav__opt" href="complaints.html">Complaints</a></li>
+                      <li><a class="nav__opt" href="404.html">404</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+
+              <li class="nav-item dropdown">
+                <button
+                  class="nav-link dropdown-toggle is-current"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                  data-bs-display="static"
+                  aria-expanded="false"
+                >
+                  Dashboard
+                  <i class="nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+                </button>
+                <div class="dropdown-menu nav__menu nav__panel nav__panel--dash">
+                  <div class="nav__col">
+                    <span class="nav__group">Money</span>
+                    <ul class="nav__list">
+                      <li>
+                        <a class="nav__opt" href="dashboard.html" aria-current="page">Overview</a>
+                      </li>
+                      <li><a class="nav__opt" href="my-plots.html">My plots</a></li>
+                      <li><a class="nav__opt" href="plot-position.html">Plot position</a></li>
+                      <li><a class="nav__opt" href="invest.html">Invest</a></li>
+                      <li><a class="nav__opt" href="watchlist.html">Watchlist</a></li>
+                    </ul>
+                  </div>
+                  <div class="nav__col">
+                    <span class="nav__group">Wallet</span>
+                    <ul class="nav__list">
+                      <li><a class="nav__opt" href="transactions.html">Transactions</a></li>
+                      <li><a class="nav__opt" href="deposit.html">Deposit</a></li>
+                      <li><a class="nav__opt" href="withdraw.html">Withdraw</a></li>
+                      <li><a class="nav__opt" href="payment-methods.html">Payment methods</a></li>
+                    </ul>
+                  </div>
+                  <div class="nav__col">
+                    <span class="nav__group">Reports</span>
+                    <ul class="nav__list">
+                      <li><a class="nav__opt" href="field-reports.html">Field reports</a></li>
+                      <li><a class="nav__opt" href="statements.html">Statements &amp; tax</a></li>
+                    </ul>
+                    <span class="nav__group">Support</span>
+                    <ul class="nav__list">
+                      <li><a class="nav__opt" href="tickets.html">Support tickets</a></li>
+                      <li><a class="nav__opt" href="ticket.html">Ticket detail</a></li>
+                    </ul>
+                  </div>
+                  <div class="nav__col">
+                    <span class="nav__group">Account</span>
+                    <ul class="nav__list">
+                      <li><a class="nav__opt" href="profile.html">Profile</a></li>
+                      <li><a class="nav__opt" href="security.html">Security</a></li>
+                      <li><a class="nav__opt" href="kyc.html">Verification</a></li>
+                      <li><a class="nav__opt" href="notifications.html">Notifications</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="topbar__end">
+            <!-- Wallet: the balance, on every page -->
+            <div class="appmenu" data-menu>
+              <button class="appwallet" type="button" aria-expanded="false">
+                <span class="appwallet__icon" aria-hidden="true">
+                  <i class="ri-wallet-3-line" aria-hidden="true"></i>
+                </span>
+                <span class="appwallet__txt">
+                  <small>Balance</small>
+                  <b>$2,416<span class="appwallet__cents">.00</span></b>
+                </span>
+              </button>
+              <div class="appmenu__pop walletpop">
+                <div class="kpis walletpop__card">
+                  <div class="kpi kpi--wallet">
+                    <div class="kpi__top">
+                      <i class="ri-wallet-3-line" aria-hidden="true"></i>
+                      <span class="kpi__label">Available balance</span>
+                    </div>
+                    <b class="kpi__fig">$2,416<small>.00</small></b>
+                    <p class="kpi__sub">of <b>$13,416</b> account value</p>
+                    <div class="kpi__bar">
+                      <i class="w" style="width: 18%"></i><i class="v" style="width: 78.3%"></i
+                      ><i class="p" style="width: 3.7%"></i>
+                    </div>
+                    <div class="kpi__key">
+                      <span><i class="w"></i>Available <b>$2,416</b></span>
+                      <span><i class="v"></i>Invested <b>$10,500</b></span>
+                      <span><i class="p"></i>Pending out <b>$500</b></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="walletpop__acts">
+                  <a class="btn btn-sm btn-ghost" href="withdraw.html">Withdraw</a>
+                  <a class="btn btn-sm btn-sprout" href="deposit.html">Add funds</a>
+                </div>
+                <div class="walletpop__foot">
+                  <a href="transactions.html"
+                    >All transactions<i class="ri-arrow-right-line" aria-hidden="true"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Notifications -->
+            <div class="appmenu" data-menu>
+              <button
+                class="appicon"
+                type="button"
+                aria-label="Notifications"
+                aria-expanded="false"
+              >
+                <i class="ri-notification-3-line" aria-hidden="true"></i>
+                <span class="appicon__dot"></span>
+              </button>
+              <div class="appmenu__pop">
+                <div class="appmenu__head">
+                  <b>Notifications</b>
+                  <small class="appmenu__count">2 new</small>
+                </div>
+                <a class="notif is-new" href="plot-detail.html">
+                  <span class="notif__icon"
+                    ><i class="ri-file-check-line" aria-hidden="true"></i
+                  ></span>
+                  <span><b>Field report filed</b><small>AV&ndash;0417 Yellow maize</small></span>
+                  <em>4 days ago</em>
+                </a>
+                <a class="notif is-new" href="plot-detail.html">
+                  <span class="notif__icon"
+                    ><i class="ri-bank-card-line" aria-hidden="true"></i
+                  ></span>
+                  <span
+                    ><b>Payout scheduled</b
+                    ><small>AV&ndash;0388 &middot; $2,240 in 18 days</small></span
+                  >
+                  <em>1 week ago</em>
+                </a>
+                <a class="notif" href="plot-detail.html">
+                  <span class="notif__icon"><i class="ri-plant-line" aria-hidden="true"></i></span>
+                  <span
+                    ><b>Plot fully funded</b
+                    ><small>AV&ndash;0428 Robusta coffee closed at 100%</small></span
+                  >
+                  <em>2 weeks ago</em>
+                </a>
+                <div class="appmenu__sep"></div>
+                <a href="notifications.html">Mark all as read</a>
+              </div>
+            </div>
+
+            <!-- Account -->
+            <div class="appmenu" data-menu>
+              <button class="appuser" type="button" aria-expanded="false">
+                <span class="appuser__av">SR</span>
+                <span class="appuser__name">Sadia Rahman</span>
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <div class="appmenu__pop">
+                <div class="appmenu__head">
+                  <span class="appuser__av">SR</span>
+                  <span><b>Sadia Rahman</b><small><a href="https://getpremiumweb.com/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5c2f3d38353d1c39243d312c3039723f3331">[email&#160;protected]</a></small></span>
+                </div>
+                <a href="profile.html">Account settings</a>
+                <a href="payment-methods.html">Payout method <em>Bank &bull;&bull;4417</em></a>
+                <a href="statements.html">Tax documents</a>
+                <a href="kyc.html">Verification <em>Complete</em></a>
+                <div class="appmenu__sep"></div>
+                <a href="contact.html">Help centre</a>
+                <a href="signin.html">Sign out</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="main">
+        <div class="phead">
+          <div class="container phead__inner">
+            <span class="phead__pic"
+              >SR
+              <span class="phead__tick">
+                <i class="ri-check-line" aria-hidden="true"></i>
+              </span>
+            </span>
+
+            <div>
+              <h1 class="phead__name">Good morning, <em>Sadia</em>.</h1>
+              <p class="phead__sub">
+                <span>Four plots running, one settling</span><i></i>
+                <span>Next payout <b>in 18 days</b></span
+                ><i></i>
+                <span>Investor since April 2024</span>
+              </p>
+            </div>
+
+            <div class="phead__acts">
+              <a class="btn btn-outline-light" href="withdraw.html">Withdraw</a>
+              <a class="btn btn-sprout" href="deposit.html">Add funds</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="layout">
+          <div class="container layout__inner">
+            <div class="row g-xl-2 g-xxl-4">
+              <div class="col-12 col-lg-3 col-xl-2">
+                <nav class="pnav" id="sideNav" aria-label="Dashboard">
+                  <a class="pnav__link is-on" href="dashboard.html" aria-current="page">
+                    <i class="ri-layout-grid-line" aria-hidden="true"></i>
+                    Overview
+                  </a>
+
+                  <a class="pnav__link" href="my-plots.html">
+                    <i class="ri-plant-line" aria-hidden="true"></i>
+                    My plots
+                    <span class="pnav__tag">4</span>
+                  </a>
+
+                  <a class="pnav__link" href="invest.html">
+                    <i class="ri-add-circle-line" aria-hidden="true"></i>
+                    Invest
+                  </a>
+
+                  <a class="pnav__link" href="watchlist.html">
+                    <i class="ri-star-line" aria-hidden="true"></i>
+                    Watchlist
+                  </a>
+
+                  <a class="pnav__link" href="transactions.html">
+                    <i class="ri-list-unordered" aria-hidden="true"></i>
+                    Transactions
+                  </a>
+
+                  <a class="pnav__link" href="deposit.html">
+                    <i class="ri-download-2-line" aria-hidden="true"></i>
+                    Deposit
+                  </a>
+
+                  <a class="pnav__link" href="withdraw.html">
+                    <i class="ri-upload-2-line" aria-hidden="true"></i>
+                    Withdraw
+                  </a>
+
+                  <a class="pnav__link" href="payment-methods.html">
+                    <i class="ri-bank-card-line" aria-hidden="true"></i>
+                    Payment methods
+                  </a>
+
+                  <a class="pnav__link" href="field-reports.html">
+                    <i class="ri-file-text-line" aria-hidden="true"></i>
+                    Field reports
+                  </a>
+
+                  <a class="pnav__link" href="statements.html">
+                    <i class="ri-folder-line" aria-hidden="true"></i>
+                    Statements &amp; tax
+                  </a>
+
+                  <a class="pnav__link" href="profile.html">
+                    <i class="ri-user-line" aria-hidden="true"></i>
+                    Profile
+                  </a>
+
+                  <a class="pnav__link" href="security.html">
+                    <i class="ri-shield-check-line" aria-hidden="true"></i>
+                    Security
+                  </a>
+
+                  <a class="pnav__link" href="kyc.html">
+                    <i class="ri-profile-line" aria-hidden="true"></i>
+                    Verification
+                  </a>
+
+                  <a class="pnav__link" href="notifications.html">
+                    <i class="ri-notification-3-line" aria-hidden="true"></i>
+                    Notifications
+                    <span class="pnav__tag">2</span>
+                  </a>
+
+                  <a class="pnav__link" href="tickets.html">
+                    <i class="ri-chat-3-line" aria-hidden="true"></i>
+                    Tickets
+                  </a>
+
+                  <a class="pnav__link" href="contact.html">
+                    <i class="ri-question-line" aria-hidden="true"></i>
+                    Help
+                  </a>
+
+                  <a class="pnav__link" href="signin.html">
+                    <i class="ri-logout-box-r-line" aria-hidden="true"></i>
+                    Sign out
+                  </a>
+                </nav>
+              </div>
+
+              <div class="col-12 col-lg-9 col-xl-10">
+                <section class="band">
+                  <div class="shead">
+                    <div>
+                      <span class="eyebrow">Your position</span>
+                      <h2>Where the money sits today.</h2>
+                    </div>
+                    <div class="segment">
+                      <button class="is-on" type="button">Season 2026</button>
+                      <button type="button">All time</button>
+                    </div>
+                  </div>
+
+                  <div class="row g-0 kpis">
+                    <div class="col-12 col-sm-6 col-xl-3 kpi kpi--wallet">
+                      <div class="kpi__top">
+                        <i class="ri-wallet-3-line" aria-hidden="true"></i>
+                        <span class="kpi__label">Available balance</span>
+                        <a
+                          class="kpi__link"
+                          href="transactions.html"
+                          aria-label="Open wallet"
+                          title="Open wallet"
+                          ><i class="ri-arrow-right-line" aria-hidden="true"></i
+                        ></a>
+                      </div>
+                      <b class="kpi__fig">$2,416<small>.00</small></b>
+                      <p class="kpi__sub">of <b>$13,416</b> account value</p>
+                      <div class="kpi__bar">
+                        <i class="w" style="width: 18%"></i><i class="v" style="width: 78.3%"></i
+                        ><i class="p" style="width: 3.7%"></i>
+                      </div>
+                      <div class="kpi__key">
+                        <span><i class="w"></i>Available <b>$2,416</b></span>
+                        <span><i class="v"></i>Invested <b>$10,500</b></span>
+                        <span><i class="p"></i>Pending out <b>$500</b></span>
+                      </div>
+                      <p class="kpi__note">Plus <b>$1,214</b> expected at harvest.</p>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-xl-3 kpi">
+                      <div class="kpi__top">
+                        <i class="ri-plant-line" aria-hidden="true"></i>
+                        <span class="kpi__label">In the ground</span>
+                      </div>
+                      <b class="kpi__fig">$9,500</b>
+                      <div class="kpi__bar">
+                        <i class="a" style="width: 52.6%"></i><i class="b" style="width: 26.3%"></i
+                        ><i class="c" style="width: 21.1%"></i>
+                      </div>
+                      <div class="kpi__key">
+                        <span><i class="a"></i>Wheat <b>$5,000</b></span>
+                        <span><i class="b"></i>Maize <b>$2,500</b></span>
+                        <span><i class="c"></i>Groundnut <b>$2,000</b></span>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-xl-3 kpi">
+                      <div class="kpi__top">
+                        <i class="ri-refund-2-line" aria-hidden="true"></i>
+                        <span class="kpi__label">Returned to date</span>
+                      </div>
+                      <!-- data-seg-alt holds the "All time" figure; section 21 of
+                           main.js swaps it in when the switch above changes -->
+                      <b class="kpi__fig" data-seg-alt="$6,958">$4,116</b>
+                      <div class="kpi__bar">
+                        <i class="a" style="width: 65.7%" data-seg-alt-w="83.4%"></i
+                        ><i class="b" style="width: 34.3%" data-seg-alt-w="16.6%"></i>
+                      </div>
+                      <div class="kpi__key">
+                        <span><i class="a"></i>Principal <b data-seg-alt="$5,800">$3,300</b></span>
+                        <span><i class="b"></i>Margin kept <b data-seg-alt="$1,158">$816</b></span>
+                      </div>
+                      <p
+                        class="kpi__note"
+                        data-seg-alt="Four seasons closed, &lt;b&gt;all on schedule&lt;/b&gt;."
+                      >
+                        Two seasons closed, <b>both on schedule</b>.
+                      </p>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-xl-3 kpi kpi--soil">
+                      <div class="kpi__top">
+                        <i class="ri-time-line" aria-hidden="true"></i>
+                        <span class="kpi__label">Next payout</span>
+                      </div>
+                      <b class="kpi__fig">$2,240</b>
+                      <div class="kpi__bar">
+                        <i class="s" style="width: 83%"></i><i class="d" style="width: 17%"></i>
+                      </div>
+                      <div class="kpi__key kpi__key--text">
+                        <span>Month <b>10</b> of 12 &middot; AV&ndash;0388 Groundnut</span>
+                      </div>
+                      <p class="kpi__note">Settling now, <b>18 days</b> to your account.</p>
+                    </div>
+                  </div>
+                </section>
+
+                <div class="band">
+                  <div class="row g-4">
+                    <div class="col-12 col-xl-7">
+                      <section class="panel panel--fill" aria-labelledby="chTitle">
+                        <div class="panel__head">
+                          <h2 id="chTitle">Portfolio value<small>Last twelve months</small></h2>
+                          <a class="panel__act" href="transactions.html">Full history &rarr;</a>
+                        </div>
+
+                        <div class="panel__body panel__body--grow">
+                          <p class="chart__now">
+                            <b>$11,714</b>
+                            <span class="chart__delta">
+                              <i class="ri-arrow-up-line" aria-hidden="true"></i>
+                              88.9% this season
+                            </span>
+                          </p>
+
+                          <div class="chart">
+                            <div class="chart__y" aria-hidden="true">
+                              <span>$12k</span><span>$9k</span><span>$6k</span>
+                            </div>
+                            <div class="chart__plot">
+                              <svg
+                                class="chart__svg"
+                                viewBox="0 0 320 120"
+                                preserveAspectRatio="none"
+                                role="img"
+                                aria-label="Portfolio value rose from $6,200 in September 2026 to $11,714 in August 2027"
+                              >
+                                <defs>
+                                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#47B26B" stop-opacity=".26" />
+                                    <stop offset="100%" stop-color="#47B26B" stop-opacity="0" />
+                                  </linearGradient>
+                                </defs>
+                                <path
+                                  class="chart__fill"
+                                  d="M0,116 L29.1,112 L58.2,98 L87.3,94 L116.4,80 L145.5,68 L174.5,58 L203.6,52 L232.7,36 L261.8,28 L290.9,16 L320,5.7 L320,120 L0,120 Z"
+                                />
+                                <path
+                                  class="chart__line"
+                                  d="M0,116 L29.1,112 L58.2,98 L87.3,94 L116.4,80 L145.5,68 L174.5,58 L203.6,52 L232.7,36 L261.8,28 L290.9,16 L320,5.7"
+                                />
+                                <circle class="chart__dot" cx="320" cy="5.7" r="3.6" />
+                              </svg>
+                            </div>
+                            <div class="chart__scale">
+                              <span>Sep 2026</span><span>Feb 2027</span><span>Aug 2027</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="panel__foot">
+                          <span class="kfig"><em>Principal in</em><b>$10,500</b></span>
+                          <span class="kfig"><em>Margin banked</em><b>$816</b></span>
+                          <span class="kfig"><em>Strongest month</em><b>May 2027</b></span>
+                        </div>
+                      </section>
+                    </div>
+
+                    <div class="col-12 col-xl-5">
+                      <section class="panel panel--fill" aria-labelledby="repTitle">
+                        <div class="panel__head">
+                          <h2 id="repTitle">
+                            Latest field reports<small>Four plots reporting</small>
+                          </h2>
+                          <a class="panel__act" href="field-reports.html">All &rarr;</a>
+                        </div>
+
+                        <div class="panel__list">
+                          <a class="rep" href="plot-detail.html">
+                            <span class="rep__dot rep__dot--green">
+                              <i class="ri-plant-line" aria-hidden="true"></i>
+                            </span>
+                            <span>
+                              <b>Tasselling on schedule</b>
+                              <small>Yellow maize &middot; Nakuru County</small>
+                            </span>
+                            <span class="rep__meta"><em>AV&ndash;0417</em><i>4d</i></span>
+                          </a>
+
+                          <a class="rep" href="plot-detail.html">
+                            <span class="rep__dot rep__dot--soil">
+                              <i class="ri-alarm-warning-line" aria-hidden="true"></i>
+                            </span>
+                            <span>
+                              <b>Harvest weighed and graded</b>
+                              <small>Groundnut &middot; Kano, Nigeria</small>
+                            </span>
+                            <span class="rep__meta"><em>AV&ndash;0388</em><i>1w</i></span>
+                          </a>
+
+                          <a class="rep" href="plot-detail.html">
+                            <span class="rep__dot rep__dot--blue">
+                              <i class="ri-drop-line" aria-hidden="true"></i>
+                            </span>
+                            <span>
+                              <b>Second irrigation complete</b>
+                              <small>Hard red wheat &middot; Ca&ntilde;uelas</small>
+                            </span>
+                            <span class="rep__meta"><em>AV&ndash;0402</em><i>2w</i></span>
+                          </a>
+
+                          <a class="rep" href="plot-detail.html">
+                            <span class="rep__dot rep__dot--soil">
+                              <i class="ri-flood-line" aria-hidden="true"></i>
+                            </span>
+                            <span>
+                              <b>Soil test returned</b>
+                              <small>Sesame &middot; Amreli, Gujarat</small>
+                            </span>
+                            <span class="rep__meta"><em>AV&ndash;0431</em><i>3w</i></span>
+                          </a>
+                        </div>
+
+                        <div class="panel__foot panel__foot--note">
+                          Every plot is visited at least twice a season by an independent
+                          agronomist.
+                        </div>
+                      </section>
+                    </div>
+                  </div>
+                </div>
+
+                <section class="band">
+                  <div class="shead">
+                    <div>
+                      <span class="eyebrow">Season timeline</span>
+                      <h2>When each plot pays out.</h2>
+                    </div>
+                    <button
+                      class="golink"
+                      type="button"
+                      data-csv="#payoutTimeline"
+                      data-csv-name="furrow-payout-schedule.csv"
+                      data-csv-rows=".tl__row"
+                      data-csv-cols="Crop=.tl__label b|Plot=.tl__label small|Stage=.tl__chip|Time left=.tl__left|Expected payout=.tl__end b|Pays out=.tl__end em"
+                    >
+                      Export schedule &rarr;
+                    </button>
+                  </div>
+
+                  <div class="panel">
+                    <div class="tl" id="payoutTimeline">
+                      <div class="tl__months">
+                        <div class="tl__spacer"></div>
+                        <div class="tl__scale">
+                          <span class="tl__m is-year">Sep<em>2026</em></span
+                          ><span class="tl__m">Oct</span><span class="tl__m">Nov</span
+                          ><span class="tl__m">Dec</span
+                          ><span class="tl__m is-year">Jan<em>2027</em></span
+                          ><span class="tl__m">Feb</span><span class="tl__m">Mar</span
+                          ><span class="tl__m">Apr</span><span class="tl__m">May</span
+                          ><span class="tl__m">Jun</span><span class="tl__m">Jul</span
+                          ><span class="tl__m">Aug</span>
+                        </div>
+                        <div class="tl__spacer tl__spacer--end"></div>
+                      </div>
+
+                      <a class="tl__row" href="plot-detail.html">
+                        <div class="tl__label">
+                          <div>
+                            <b>Groundnut</b>
+                            <small>AV&ndash;0388 &middot; Kano, Nigeria</small>
+                            <span class="tl__meta">
+                              <span class="tl__chip tl__chip--soil"><i></i>Settling</span>
+                              <span class="tl__left">2 mo left</span>
+                            </span>
+                          </div>
+                          <i class="ri-arrow-right-line tl__go" aria-hidden="true"></i>
+                        </div>
+                        <div class="tl__track">
+                          <span
+                            class="tl__bar tl__bar--soil"
+                            style="width: calc(2 / 12 * 100%)"
+                          ></span>
+                        </div>
+                        <div class="tl__end"><b>$2,240</b><em>Oct 2026</em></div>
+                      </a>
+
+                      <a class="tl__row" href="plot-detail.html">
+                        <div class="tl__label">
+                          <div>
+                            <b>Yellow maize</b>
+                            <small>AV&ndash;0417 &middot; Nakuru County</small>
+                            <span class="tl__meta">
+                              <span class="tl__chip tl__chip--green"><i></i>Growing</span>
+                              <span class="tl__left">6 mo left</span>
+                            </span>
+                          </div>
+                          <i class="ri-arrow-right-line tl__go" aria-hidden="true"></i>
+                        </div>
+                        <div class="tl__track">
+                          <span
+                            class="tl__bar tl__bar--green"
+                            style="width: calc(6 / 12 * 100%)"
+                          ></span>
+                        </div>
+                        <div class="tl__end"><b>$2,830</b><em>Feb 2027</em></div>
+                      </a>
+
+                      <a class="tl__row" href="plot-detail.html">
+                        <div class="tl__label">
+                          <div>
+                            <b>Hard red wheat</b>
+                            <small>AV&ndash;0402 &middot; Ca&ntilde;uelas</small>
+                            <span class="tl__meta">
+                              <span class="tl__chip tl__chip--green"><i></i>Growing</span>
+                              <span class="tl__left">7 mo left</span>
+                            </span>
+                          </div>
+                          <i class="ri-arrow-right-line tl__go" aria-hidden="true"></i>
+                        </div>
+                        <div class="tl__track">
+                          <span
+                            class="tl__bar tl__bar--green"
+                            style="width: calc(7 / 12 * 100%)"
+                          ></span>
+                        </div>
+                        <div class="tl__end"><b>$5,530</b><em>Mar 2027</em></div>
+                      </a>
+
+                      <a class="tl__row" href="plot-detail.html">
+                        <div class="tl__label">
+                          <div>
+                            <b>Sesame</b>
+                            <small>AV&ndash;0431 &middot; Amreli, Gujarat</small>
+                            <span class="tl__meta">
+                              <span class="tl__chip tl__chip--pale"><i></i>Funding</span>
+                              <span class="tl__left">11 mo left</span>
+                            </span>
+                          </div>
+                          <i class="ri-arrow-right-line tl__go" aria-hidden="true"></i>
+                        </div>
+                        <div class="tl__track">
+                          <span
+                            class="tl__bar tl__bar--pale"
+                            style="width: calc(11 / 12 * 100%)"
+                          ></span>
+                        </div>
+                        <div class="tl__end"><b>$1,114</b><em>Jul 2027</em></div>
+                      </a>
+
+                      <div class="tl__sum">
+                        <span><i class="tl__key--green"></i> Growing</span>
+                        <span><i class="tl__key--pale"></i> Still funding</span>
+                        <span><i class="tl__key--soil"></i> Settling</span>
+                        <span class="tl__total">Expected across four plots <b>$11,714</b></span>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="band">
+                  <div class="shead">
+                    <div>
+                      <span class="eyebrow">Statement</span>
+                      <h2>Six movements since March.</h2>
+                    </div>
+                    <a class="golink" href="statements.html">Download full statement &rarr;</a>
+                  </div>
+
+                  <div class="panel">
+                    <div class="tbl-scroll">
+                      <table class="stmt">
+                        <caption class="visually-hidden">
+                          Account movements, most recent first
+                        </caption>
+                        <thead>
+                          <tr>
+                            <th scope="col">Movement</th>
+                            <th scope="col">Plot</th>
+                            <th scope="col">Date</th>
+                            <th scope="col" class="num">Amount</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>
+                              <span class="stmt__mv">
+                                <span class="stmt__ico stmt__ico--out"
+                                  ><i class="ri-upload-line" aria-hidden="true"></i
+                                ></span>
+                                <span
+                                  ><b>Committed to season</b
+                                  ><small>Sesame &middot; Amreli, Gujarat</small></span
+                                >
+                              </span>
+                            </td>
+                            <td><a class="stmt__plot" href="plot-detail.html">AV&ndash;0431</a></td>
+                            <td class="stmt__date">14 Aug 2026</td>
+                            <td class="num"><span class="stmt__amt">&minus;$1,000</span></td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <span class="stmt__mv">
+                                <span class="stmt__ico stmt__ico--in"
+                                  ><i class="ri-download-line" aria-hidden="true"></i
+                                ></span>
+                                <span
+                                  ><b>Payout settled</b
+                                  ><small>Groundnut &middot; season closed</small></span
+                                >
+                              </span>
+                            </td>
+                            <td><a class="stmt__plot" href="plot-detail.html">AV&ndash;0362</a></td>
+                            <td class="stmt__date">02 Aug 2026</td>
+                            <td class="num">
+                              <span class="stmt__amt stmt__amt--in">+$2,704</span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <span class="stmt__mv">
+                                <span class="stmt__ico stmt__ico--out"
+                                  ><i class="ri-upload-line" aria-hidden="true"></i
+                                ></span>
+                                <span
+                                  ><b>Committed to season</b
+                                  ><small>Yellow maize &middot; Nakuru County</small></span
+                                >
+                              </span>
+                            </td>
+                            <td><a class="stmt__plot" href="plot-detail.html">AV&ndash;0417</a></td>
+                            <td class="stmt__date">28 Jun 2026</td>
+                            <td class="num"><span class="stmt__amt">&minus;$2,500</span></td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <span class="stmt__mv">
+                                <span class="stmt__ico stmt__ico--out"
+                                  ><i class="ri-upload-line" aria-hidden="true"></i
+                                ></span>
+                                <span
+                                  ><b>Committed to season</b
+                                  ><small>Hard red wheat &middot; Ca&ntilde;uelas</small></span
+                                >
+                              </span>
+                            </td>
+                            <td><a class="stmt__plot" href="plot-detail.html">AV&ndash;0402</a></td>
+                            <td class="stmt__date">19 May 2026</td>
+                            <td class="num"><span class="stmt__amt">&minus;$5,000</span></td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <span class="stmt__mv">
+                                <span class="stmt__ico stmt__ico--in"
+                                  ><i class="ri-download-line" aria-hidden="true"></i
+                                ></span>
+                                <span
+                                  ><b>Payout settled</b
+                                  ><small>Sorghum &middot; season closed</small></span
+                                >
+                              </span>
+                            </td>
+                            <td><a class="stmt__plot" href="plot-detail.html">AV&ndash;0341</a></td>
+                            <td class="stmt__date">04 Apr 2026</td>
+                            <td class="num">
+                              <span class="stmt__amt stmt__amt--in">+$1,412</span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>
+                              <span class="stmt__mv">
+                                <span class="stmt__ico stmt__ico--in"
+                                  ><i class="ri-download-line" aria-hidden="true"></i
+                                ></span>
+                                <span
+                                  ><b>Deposit received</b
+                                  ><small>Bank transfer &bull;&bull;4417</small></span
+                                >
+                              </span>
+                            </td>
+                            <td><span class="stmt__plot stmt__plot--none">&mdash;</span></td>
+                            <td class="stmt__date">22 Mar 2026</td>
+                            <td class="num">
+                              <span class="stmt__amt stmt__amt--in">+$3,000</span>
+                            </td>
+                          </tr>
+                        </tbody>
+                        <tfoot>
+                          <tr>
+                            <td colspan="3">Net movement across six entries</td>
+                            <td class="num">&minus;$1,384</td>
+                          </tr>
+                        </tfoot>
+                      </table>
+                    </div>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- In-app footer =============================================== -->
+      <footer class="footer">
+        <!-- Watermark -->
+        <img
+          class="footer__mark"
+          src="assets/img/brand/footer-mark.png"
+          alt=""
+          aria-hidden="true"
+        >
+
+        <!-- 2 · Directory -->
+        <div class="container">
+          <div class="row fmain">
+            <div class="col-12 col-lg-5 fmain__col fbrand">
+              <a class="brand" href="index.html" aria-label="Furrow — home">
+                <img
+                  class="brand__mark"
+                  src="assets/img/brand/brand-mark.png"
+                  alt=""
+                  aria-hidden="true"
+                >
+                <img
+                  class="brand__logo"
+                  src="assets/img/brand/logo-furrow.png"
+                  alt="Furrow"
+                  width="301"
+                  height="58"
+                >
+              </a>
+
+              <p>
+                Retail investors funding single working farm plots, one crop and one season at a
+                time. Operating since 2021 across eleven countries.
+              </p>
+
+              <div class="falert">
+                <div class="falert__field">
+                  <i class="falert__icon ri-mail-line" aria-hidden="true"></i>
+                  <label class="visually-hidden" for="alertMail"
+                    >Email address for season alerts</label
+                  >
+                  <input
+                    type="email"
+                    id="alertMail"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                  >
+                  <button class="falert__go" type="button" aria-label="Subscribe to season alerts">
+                    <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg fmain__col">
+              <h3>Invest</h3>
+              <ul>
+                <li>
+                  <a href="plots.html">Open plots <span class="fmain__flag">14</span></a>
+                </li>
+                <li><a href="closed-seasons.html">Closed seasons</a></li>
+                <li><a href="index.html#how">How it works</a></li>
+                <li><a href="index.html#risk">Returns &amp; risk</a></li>
+                <li><a href="index.html#fees">Fees</a></li>
+                <li><a href="track-record.html">Track record</a></li>
+              </ul>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg fmain__col">
+              <h3>Company</h3>
+              <ul>
+                <li><a href="about.html">About Furrow</a></li>
+                <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 · Base -->
+        <div class="container fbase">
+           <p>&copy; 2026,All rights reserved || Designed By<a href="https://www.linkedin.com/in/dev-nayem/">Developer Nayem.</a> </p>
+          <nav aria-label="Legal">
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="risk-statement.html">Risk statement</a>
+            <a href="complaints.html">Complaints</a>
+          </nav>
+          <span class="fbase__note"><i></i> Capital at risk</span>
+        </div>
+      </footer>
+    </div>
+
+    <button class="pnav__scrim" type="button" data-scrim aria-label="Close menu"></button>
+
+    <!-- Back to top ======================================================= -->
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+      <i class="ri-arrow-up-line" aria-hidden="true"></i>
+    </button>
+
+    <!-- Scripts: vendor first, then theme -->
+    <script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"873af0e69d004b91b2c950371685c397","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+
+</html>

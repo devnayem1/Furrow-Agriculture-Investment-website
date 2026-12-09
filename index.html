@@ -1,0 +1,1971 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="assets/img/brand/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
+    <meta name="theme-color" content="#16513a">
+    <title>Furrow — Agriculture Investment </title>
+    <meta
+      name="description"
+      content="Fund the working costs of a single vetted farm plot. When the crop sells to its contracted buyer, your principal and a share of the margin come back. Capital at risk."
+    >
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&amp;family=Caveat:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    >
+
+    <!-- Styles: vendor first, then theme -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <!-- Preloader ========================================================= -->
+    <div class="preloader" id="preloader" role="status" aria-label="Loading">
+      <div class="preloader__inner">
+        <img
+          class="preloader__mark"
+          src="assets/img/brand/brand-mark.png"
+          alt=""
+          aria-hidden="true"
+        >
+        <span class="preloader__bar"><i></i></span>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- PARTIAL: header — shared by every page. See README.txt -->
+    <header class="site-header" id="siteHeader">
+      <!-- Tier 1 · live tape -->
+      <div class="header__rail">
+        <div class="container rail__inner">
+          <span class="rail__label">
+            <span class="rail__beacon" aria-hidden="true"></span>
+            Season 2026 board
+          </span>
+
+          <div class="tape" role="group" aria-label="Live plot activity">
+            <div class="tape__track">
+              <!-- set A -->
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0417</span
+                ><span class="tape__crop">Maize &middot; Nakuru</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>68%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0431</span
+                ><span class="tape__crop">Sesame &middot; Amreli</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>34%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0428</span
+                ><span class="tape__crop">Coffee &middot; L&acirc;m &#272;&#7891;ng</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>92%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0402</span
+                ><span class="tape__crop">Wheat &middot; Ca&ntilde;uelas</span>
+                <span class="tape__val tape__val--soil">Growing &middot; month 4/12</span>
+              </a>
+              <a class="tape__item" href="plot-detail.html">
+                <span class="tape__id">AV&ndash;0388</span
+                ><span class="tape__crop">Groundnut &middot; Kano</span>
+                <span class="tape__val">Paid out 12.1% net</span>
+              </a>
+              <span class="tape__item">
+                <span class="tape__crop">Next payout</span>
+                <span class="tape__val tape__val--soil">AV&ndash;0396 &middot; in 18 days</span>
+              </span>
+
+              <!-- set B · duplicate, for a seamless loop (aria-hidden) -->
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0417</span
+                ><span class="tape__crop">Maize &middot; Nakuru</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>68%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0431</span
+                ><span class="tape__crop">Sesame &middot; Amreli</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>34%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0428</span
+                ><span class="tape__crop">Coffee &middot; L&acirc;m &#272;&#7891;ng</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>92%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0402</span
+                ><span class="tape__crop">Wheat &middot; Ca&ntilde;uelas</span>
+                <span class="tape__val tape__val--soil">Growing &middot; month 4/12</span>
+              </a>
+              <a class="tape__item" href="plot-detail.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0388</span
+                ><span class="tape__crop">Groundnut &middot; Kano</span>
+                <span class="tape__val">Paid out 12.1% net</span>
+              </a>
+              <span class="tape__item" aria-hidden="true">
+                <span class="tape__crop">Next payout</span>
+                <span class="tape__val tape__val--soil">AV&ndash;0396 &middot; in 18 days</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="rail__aside">
+            <a class="rail__link" href="#track-record">Track record</a>
+
+            <div class="dropdown rail__menu">
+              <button
+                class="rail__link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false"
+                aria-label="Change currency"
+              >
+                <span data-currency-label>USD</span>
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <ul class="dropdown-menu rail__dropdown">
+                <li>
+                  <button class="rail__opt" type="button" data-currency="USD">
+                    USD &middot; US Dollar
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="EUR">
+                    EUR &middot; Euro
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="GBP">
+                    GBP &middot; Pound Sterling
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="KES">
+                    KES &middot; Kenyan Shilling
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="INR">
+                    INR &middot; Indian Rupee
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <div class="dropdown rail__menu">
+              <button
+                class="rail__link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false"
+              >
+                Help
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end rail__dropdown">
+                <li><a class="rail__opt" href="#faq">Frequently asked questions</a></li>
+                <li><a class="rail__opt" href="#how">How it works</a></li>
+                <li><a class="rail__opt" href="#risk">Returns &amp; risk</a></li>
+                <li><a class="rail__opt" href="#fees">Fee model</a></li>
+                <li><a class="rail__opt" href="contact.html">Contact us</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier 2 · navbar -->
+      <div class="header__bar">
+        <nav class="navbar navbar-expand-xl" aria-label="Primary">
+          <div class="container">
+            <a class="navbar-brand brand" href="index.html" aria-label="Furrow — home">
+              <img
+                class="brand__mark"
+                src="assets/img/brand/brand-mark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <img
+                class="brand__logo"
+                src="assets/img/brand/logo-furrow.png"
+                alt="Furrow"
+                width="301"
+                height="58"
+              >
+            </a>
+
+            <div class="collapse navbar-collapse" id="primaryNav">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html" aria-current="page">Home</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="plots.html"
+                    >Open plots <span class="nav__count">14</span></a
+                  >
+                </li>
+
+                <li class="nav-item dropdown">
+                  <button
+                    class="nav-link dropdown-toggle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    data-bs-display="static"
+                    aria-expanded="false"
+                  >
+                    Pages
+                    <i class="nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+                  </button>
+                  <div class="dropdown-menu nav__menu nav__panel nav__panel--pages">
+                    <div class="nav__col">
+                      <span class="nav__group">Site</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="plot-detail.html">Plot detail</a></li>
+                        <li><a class="nav__opt" href="track-record.html">Track record</a></li>
+                        <li><a class="nav__opt" href="closed-seasons.html">Closed seasons</a></li>
+                        <li><a class="nav__opt" href="blog-detail.html">Blog post</a></li>
+                        <li><a class="nav__opt" href="contact.html">Contact</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Account</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="signin.html">Sign in</a></li>
+                        <li><a class="nav__opt" href="signup.html">Sign up</a></li>
+                        <li><a class="nav__opt" href="forgot-password.html">Forgot password</a></li>
+                        <li><a class="nav__opt" href="reset-password.html">Reset password</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Legal</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="terms.html">Terms of use</a></li>
+                        <li><a class="nav__opt" href="privacy.html">Privacy</a></li>
+                        <li><a class="nav__opt" href="cookies.html">Cookies</a></li>
+                        <li><a class="nav__opt" href="risk-statement.html">Risk statement</a></li>
+                        <li><a class="nav__opt" href="complaints.html">Complaints</a></li>
+                        <li><a class="nav__opt" href="404.html">404</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="blog.html">Blog</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                  <button
+                    class="nav-link dropdown-toggle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    data-bs-display="static"
+                    aria-expanded="false"
+                  >
+                    Dashboard
+                    <i class="nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+                  </button>
+                  <div class="dropdown-menu nav__menu nav__panel nav__panel--dash">
+                    <div class="nav__col">
+                      <span class="nav__group">Money</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="dashboard.html">Overview</a></li>
+                        <li><a class="nav__opt" href="my-plots.html">My plots</a></li>
+                        <li><a class="nav__opt" href="plot-position.html">Plot position</a></li>
+                        <li><a class="nav__opt" href="invest.html">Invest</a></li>
+                        <li><a class="nav__opt" href="watchlist.html">Watchlist</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Wallet</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="transactions.html">Transactions</a></li>
+                        <li><a class="nav__opt" href="deposit.html">Deposit</a></li>
+                        <li><a class="nav__opt" href="withdraw.html">Withdraw</a></li>
+                        <li><a class="nav__opt" href="payment-methods.html">Payment methods</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Reports</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="field-reports.html">Field reports</a></li>
+                        <li><a class="nav__opt" href="statements.html">Statements &amp; tax</a></li>
+                      </ul>
+                      <span class="nav__group">Support</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="tickets.html">Support tickets</a></li>
+                        <li><a class="nav__opt" href="ticket.html">Ticket detail</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Account</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="profile.html">Profile</a></li>
+                        <li><a class="nav__opt" href="security.html">Security</a></li>
+                        <li><a class="nav__opt" href="kyc.html">Verification</a></li>
+                        <li><a class="nav__opt" href="notifications.html">Notifications</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="nav__mobile-actions">
+                <a class="btn btn-outline-light" href="signin.html"
+                  >Sign in<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+                <a class="btn btn-sprout" href="plots.html"
+                  >Browse open plots<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="bar__actions">
+              <a class="bar__signin" href="signin.html">Sign in</a>
+              <a class="btn btn-sprout btn-sm" href="plots.html"
+                >Browse open plots<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+              ></a>
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#primaryNav"
+                aria-controls="primaryNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+              </button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- /PARTIAL: header -->
+
+    <main id="main">
+      <!-- Hero ============================================================ -->
+      <section class="hero">
+        <div class="hero__texture" aria-hidden="true"></div>
+        <div class="hero__parcels" aria-hidden="true"></div>
+
+        <div class="container">
+          <div class="row hero__grid">
+            <div class="col-12 col-lg-7 hero__copy">
+              <div class="hero__eyebrow anim-hero" data-anim-delay="0">
+                <span class="pill pill--live pill--onfield"
+                  ><span class="pill__dot"></span> 3 plots funding now</span
+                >
+                <span class="hero__eyebrow-rule"></span>
+                <span class="eyebrow">Season 2026</span>
+              </div>
+
+              <h1 class="hero__title" data-anim-delay="0.1">
+                <span class="hero__lead">One field. One season.</span>
+                <span class="hero__pay"><em>One share</em> of the harvest.</span>
+              </h1>
+
+              <p class="hero__lede" data-anim-delay="0.22">
+                Fund the working costs of a single vetted farm plot &mdash; inputs, labour,
+                irrigation. The grower farms it, the crop goes to a buyer who signed before the
+                listing opened, and
+                <strong
+                  >your principal plus a share of the margin returns within 30 days of
+                  harvest.</strong
+                >
+              </p>
+
+              <div class="hero__cta anim-hero" data-anim-delay="0.36">
+                <!-- each button is wrapped so the reveal can move it without
+                     fighting .btn:hover, which also sets a transform -->
+                <span class="hero__cta-item">
+                  <a class="btn btn-sprout" href="plots.html">
+                    Browse open plots
+                    <i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i>
+                  </a>
+                </span>
+                <span class="hero__cta-item">
+                  <a class="btn btn-outline-light" href="#how"
+                    >How the money moves<i
+                      class="btn__icon ri-arrow-right-line"
+                      aria-hidden="true"
+                    ></i
+                  ></a>
+                </span>
+              </div>
+
+              <p class="hero__risk" data-anim-delay="0.46">
+                <i class="ri-information-line" aria-hidden="true"></i>
+                <span
+                  >Capital at risk. Crops fail, seasons run late, and returns are never guaranteed.
+                  Insurance covers roughly 80% of principal &mdash; not all of it.</span
+                >
+              </p>
+            </div>
+
+            <div class="col-12 col-lg-5">
+              <div class="plot-slider reveal" data-delay="3" data-slider>
+                <div class="plot-deck">
+                  <article class="plot-hero" data-slide="0">
+                    <div class="plot-hero__meter"><i data-fill="68"></i></div>
+
+                    <div class="plot-hero__top">
+                      <span class="plot-hero__pct">68%<span>funded</span></span>
+                      <span class="plot-hero__raised">$41,800 <em>of $61,500</em></span>
+                    </div>
+
+                    <div class="plot-hero__media">
+                      <img
+                        class="pc__photo"
+                        src="assets/img/plot-maize.jpg"
+                        alt="Aerial view of plot AV-0417, a maize field in Nakuru County, Kenya"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </div>
+
+                    <div class="plot-hero__body">
+                      <div class="plot-hero__head">
+                        <h2>Yellow maize</h2>
+                        <span class="pc__status"><i></i> Funding</span>
+                      </div>
+                      <p class="plot-hero__place">
+                        AV&ndash;0417 &middot; Nakuru County, Kenya &middot; 12.4 ha
+                      </p>
+
+                      <dl class="plot-hero__facts">
+                        <div>
+                          <dt>Target net</dt>
+                          <dd class="is-key">13.2%</dd>
+                        </div>
+                        <div>
+                          <dt>Term</dt>
+                          <dd>9 months</dd>
+                        </div>
+                        <div>
+                          <dt>From</dt>
+                          <dd>$250</dd>
+                        </div>
+                      </dl>
+
+                      <div class="plot-hero__cta">
+                        <a class="btn btn-field" href="plot-detail.html"
+                          >Open this plot<i
+                            class="btn__icon ri-arrow-right-line"
+                            aria-hidden="true"
+                          ></i
+                        ></a>
+                      </div>
+                    </div>
+
+                    <div class="plot-hero__foot">
+                      <span class="pc__grower">
+                        <span class="pc__av" aria-hidden="true">JM</span>
+                        <span class="pc__who"><b>Joseph Mwangi</b>Nakuru County, Kenya</span>
+                      </span>
+                    </div>
+                  </article>
+
+                  <article class="plot-hero" data-slide="1">
+                    <div class="plot-hero__meter"><i data-fill="34"></i></div>
+
+                    <div class="plot-hero__top">
+                      <span class="plot-hero__pct">34%<span>funded</span></span>
+                      <span class="plot-hero__raised">$12,400 <em>of $36,000</em></span>
+                    </div>
+
+                    <div class="plot-hero__media">
+                      <img
+                        class="pc__photo"
+                        src="assets/img/plot-sesame.jpg"
+                        alt="Aerial view of plot AV-0431, a sesame field in Amreli, Gujarat"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </div>
+
+                    <div class="plot-hero__body">
+                      <div class="plot-hero__head">
+                        <h2>Sesame</h2>
+                        <span class="pc__status"><i></i> Funding</span>
+                      </div>
+                      <p class="plot-hero__place">
+                        AV&ndash;0431 &middot; Amreli, Gujarat &middot; 8.1 ha
+                      </p>
+
+                      <dl class="plot-hero__facts">
+                        <div>
+                          <dt>Target net</dt>
+                          <dd class="is-key">11.4%</dd>
+                        </div>
+                        <div>
+                          <dt>Term</dt>
+                          <dd>11 months</dd>
+                        </div>
+                        <div>
+                          <dt>From</dt>
+                          <dd>$250</dd>
+                        </div>
+                      </dl>
+
+                      <div class="plot-hero__cta">
+                        <a class="btn btn-field" href="plot-detail.html"
+                          >Open this plot<i
+                            class="btn__icon ri-arrow-right-line"
+                            aria-hidden="true"
+                          ></i
+                        ></a>
+                      </div>
+                    </div>
+
+                    <div class="plot-hero__foot">
+                      <span class="pc__grower">
+                        <span class="pc__av" aria-hidden="true">RP</span>
+                        <span class="pc__who"><b>Rekha Patel</b>Amreli, Gujarat</span>
+                      </span>
+                    </div>
+                  </article>
+
+                  <article class="plot-hero" data-slide="2">
+                    <div class="plot-hero__meter"><i data-fill="92"></i></div>
+
+                    <div class="plot-hero__top">
+                      <span class="plot-hero__pct">92%<span>funded</span></span>
+                      <span class="plot-hero__raised">$47,900 <em>of $52,000</em></span>
+                    </div>
+
+                    <div class="plot-hero__media">
+                      <img
+                        class="pc__photo"
+                        src="assets/img/plot-coffee.jpg"
+                        alt="Aerial view of plot AV-0428, a coffee plantation in Lam Dong, Vietnam"
+                        loading="lazy"
+                        decoding="async"
+                      >
+                    </div>
+
+                    <div class="plot-hero__body">
+                      <div class="plot-hero__head">
+                        <h2>Robusta coffee</h2>
+                        <span class="pc__status"><i></i> Funding</span>
+                      </div>
+                      <p class="plot-hero__place">
+                        AV&ndash;0428 &middot; L&acirc;m &#272;&#7891;ng, Vietnam &middot; 6.7 ha
+                      </p>
+
+                      <dl class="plot-hero__facts">
+                        <div>
+                          <dt>Target net</dt>
+                          <dd class="is-key">14.8%</dd>
+                        </div>
+                        <div>
+                          <dt>Term</dt>
+                          <dd>16 months</dd>
+                        </div>
+                        <div>
+                          <dt>From</dt>
+                          <dd>$500</dd>
+                        </div>
+                      </dl>
+
+                      <div class="plot-hero__cta">
+                        <a class="btn btn-field" href="plot-detail.html"
+                          >Open this plot<i
+                            class="btn__icon ri-arrow-right-line"
+                            aria-hidden="true"
+                          ></i
+                        ></a>
+                      </div>
+                    </div>
+
+                    <div class="plot-hero__foot">
+                      <span class="pc__grower">
+                        <span class="pc__av" aria-hidden="true">NT</span>
+                        <span class="pc__who"
+                          ><b>Nguy&#7877;n Thanh</b>L&acirc;m &#272;&#7891;ng, Vietnam</span
+                        >
+                      </span>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="plot-bar">
+                  <b data-counter>1 / 3</b>
+                  <span class="track"><i data-progress style="width: 33%"></i></span>
+                  <span class="plot-nav">
+                    <button type="button" data-prev aria-label="Previous plot">
+                      <i class="ri-arrow-left-line" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" data-next aria-label="Next plot">
+                      <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                    </button>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track record strip -->
+        <div class="hero__stats" id="track-record">
+          <div class="container">
+            <div class="row g-0">
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="hstat hstat--c1">
+                  <img
+                    class="hstat__icon"
+                    src="assets/img/icons/stat-seasons.png"
+                    alt=""
+                    aria-hidden="true"
+                  >
+                  <div>
+                    <p class="hstat__num">
+                      <span class="count" data-to="41" data-dec="0" data-prefix="">41</span>
+                    </p>
+                    <p class="hstat__label">Seasons closed, start to payout</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="hstat hstat--c2">
+                  <img
+                    class="hstat__icon"
+                    src="assets/img/icons/stat-yield.png"
+                    alt=""
+                    aria-hidden="true"
+                  >
+                  <div>
+                    <p class="hstat__num">
+                      <span class="count" data-to="11.8" data-dec="1" data-prefix="">11.8</span
+                      ><sup>%</sup>
+                    </p>
+                    <p class="hstat__label">Average yield after our 12% fee</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="hstat hstat--c3">
+                  <img
+                    class="hstat__icon"
+                    src="assets/img/icons/stat-paid.png"
+                    alt=""
+                    aria-hidden="true"
+                  >
+                  <div>
+                    <p class="hstat__num">
+                      <span class="count" data-to="6.2" data-dec="1" data-prefix="$">$6.2</span
+                      ><span class="unit">M</span>
+                    </p>
+                    <p class="hstat__label">Principal and margin paid back</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-3">
+                <div class="hstat hstat--c4">
+                  <img
+                    class="hstat__icon"
+                    src="assets/img/icons/stat-term.png"
+                    alt=""
+                    aria-hidden="true"
+                  >
+                  <div>
+                    <p class="hstat__num">
+                      <span class="count" data-to="39" data-dec="0" data-prefix="">39</span
+                      ><sup>/41</sup>
+                    </p>
+                    <p class="hstat__label">Two seasons ran over term</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How the money moves ============================================= -->
+      <section class="section section--paper" id="how">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-dark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">How the money moves</span>
+              <h2>Follow the money from your account to the field and back.</h2>
+              <p>
+                Four stages. At every one of them you can see exactly where your money is sitting.
+              </p>
+            </div>
+          </div>
+
+          <!-- chevrons interlock at xl, stack as cards below -->
+          <div class="row g-3 g-xl-0 flow">
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="flow__step flow__step--pending">
+                <div class="flow__inner">
+                  <div class="flow__top">
+                    <span class="flow__icon"
+                      ><i class="ri-file-check-line" aria-hidden="true"></i
+                    ></span>
+                    <span class="flow__num">01</span>
+                  </div>
+                  <span class="flow__state">Nothing raised yet</span>
+                  <h3>The plot gets vetted</h3>
+                  <p>
+                    Soil, water rights and the grower's record all get audited. No signed buyer, no
+                    listing.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="flow__step flow__step--lift">
+                <div class="flow__inner">
+                  <div class="flow__top">
+                    <span class="flow__icon"><i class="ri-lock-line" aria-hidden="true"></i></span>
+                    <span class="flow__num">02</span>
+                  </div>
+                  <span class="flow__state">Your money &mdash; in escrow</span>
+                  <h3>You fund the season</h3>
+                  <p>
+                    From $250, held in segregated escrow until the plot funds. If it never does, you
+                    are refunded in full.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="flow__step">
+                <div class="flow__inner">
+                  <div class="flow__top">
+                    <span class="flow__icon"><i class="ri-plant-line" aria-hidden="true"></i></span>
+                    <span class="flow__num">03</span>
+                  </div>
+                  <span class="flow__state">Your money &mdash; in the ground</span>
+                  <h3>The grower farms it</h3>
+                  <p>
+                    Escrow releases against real costs. A photographed field report reaches you
+                    monthly, including the bad news.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="flow__step flow__step--solid">
+                <div class="flow__inner">
+                  <div class="flow__top">
+                    <span class="flow__icon"
+                      ><i class="ri-refund-2-line" aria-hidden="true"></i
+                    ></span>
+                    <span class="flow__num">04</span>
+                  </div>
+                  <span class="flow__state">Your money &mdash; back with you</span>
+                  <h3>The crop is sold</h3>
+                  <p>
+                    The contracted buyer takes the harvest at the floor price or better. Principal
+                    plus margin, within 30 days.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Open plots ====================================================== -->
+      <section class="section section--canvas" id="plots">
+        <div class="container">
+          <div class="sec-head sec-head--action">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-dark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">Open plots &middot; Season 2026</span>
+              <h2>Every listing is one real piece of land.</h2>
+              <p>
+                One crop, one grower, one season. No pools, no baskets, no reinvestment you didn't
+                choose.
+              </p>
+            </div>
+            <a class="sec-head__action" href="plots.html">
+              See all 14 plots
+              <i class="ri-arrow-right-line" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="plot-card">
+                <div class="plot-card__media">
+                  <img
+                    class="pc__photo"
+                    src="assets/img/plot-sesame.jpg"
+                    alt="Aerial view of plot AV-0431, a sesame field in Amreli, Gujarat"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="pc__id">AV&ndash;0431</span>
+                  <span class="pc__status"><i></i> Funding</span>
+                </div>
+
+                <div class="plot-card__body">
+                  <div class="plot-card__head">
+                    <h3>Sesame</h3>
+                    <span class="plot-card__term">11 mo</span>
+                  </div>
+                  <p class="plot-card__place">Amreli, Gujarat &middot; <span>8.1 ha</span></p>
+
+                  <div class="plot-card__fundtop">
+                    <span class="plot-card__raised">$12,400 <em>of $36,000</em></span>
+                    <span class="plot-card__pct">34%</span>
+                  </div>
+                  <span class="pc__track"><span class="pc__fill" data-fill="34"></span></span>
+
+                  <dl class="plot-card__facts">
+                    <div>
+                      <dt>Target net</dt>
+                      <dd class="is-key">11.4%</dd>
+                    </div>
+                    <div>
+                      <dt>Floor</dt>
+                      <dd>$1,190/t</dd>
+                    </div>
+                    <div>
+                      <dt>Insured</dt>
+                      <dd class="is-land">80%</dd>
+                    </div>
+                  </dl>
+
+                  <div class="plot-card__cta">
+                    <a class="btn btn-field btn-sm" href="plot-detail.html"
+                      >Open this plot<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                    ></a>
+                  </div>
+
+                  <div class="plot-card__foot">
+                    <span class="pc__grower">
+                      <span class="pc__av" aria-hidden="true">RP</span>
+                      <span class="pc__who"><b>Rekha Patel</b></span>
+                    </span>
+                    <span class="plot-card__min"><b>$250</b>minimum</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="plot-card">
+                <div class="plot-card__media">
+                  <img
+                    class="pc__photo"
+                    src="assets/img/plot-coffee.jpg"
+                    alt="Aerial view of plot AV-0428, a coffee plantation in Lam Dong, Vietnam"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="pc__id">AV&ndash;0428</span>
+                  <span class="pc__status"><i></i> Funding</span>
+                </div>
+
+                <div class="plot-card__body">
+                  <div class="plot-card__head">
+                    <h3>Robusta coffee</h3>
+                    <span class="plot-card__term">16 mo</span>
+                  </div>
+                  <p class="plot-card__place">
+                    L&acirc;m &#272;&#7891;ng, Vietnam &middot; <span>6.7 ha</span>
+                  </p>
+
+                  <div class="plot-card__fundtop">
+                    <span class="plot-card__raised">$47,900 <em>of $52,000</em></span>
+                    <span class="plot-card__pct">92%</span>
+                  </div>
+                  <span class="pc__track"><span class="pc__fill" data-fill="92"></span></span>
+
+                  <dl class="plot-card__facts">
+                    <div>
+                      <dt>Target net</dt>
+                      <dd class="is-key">14.8%</dd>
+                    </div>
+                    <div>
+                      <dt>Floor</dt>
+                      <dd>$2,240/t</dd>
+                    </div>
+                    <div>
+                      <dt>Insured</dt>
+                      <dd class="is-land">80%</dd>
+                    </div>
+                  </dl>
+
+                  <div class="plot-card__cta">
+                    <a class="btn btn-field btn-sm" href="plot-detail.html"
+                      >Open this plot<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                    ></a>
+                  </div>
+
+                  <div class="plot-card__foot">
+                    <span class="pc__grower">
+                      <span class="pc__av" aria-hidden="true">NT</span>
+                      <span class="pc__who"><b>Nguy&#7877;n Thanh</b></span>
+                    </span>
+                    <span class="plot-card__min"><b>$500</b>minimum</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-4">
+              <article class="plot-card">
+                <div class="plot-card__media">
+                  <img
+                    class="pc__photo"
+                    src="assets/img/plot-wheat.jpg"
+                    alt="Aerial view of plot AV-0402, a wheat field in Canuelas, Argentina"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <span class="pc__id">AV&ndash;0402</span>
+                  <span class="pc__status pc__status--closed"><i></i> Growing</span>
+                </div>
+
+                <div class="plot-card__body">
+                  <div class="plot-card__head">
+                    <h3>Hard red wheat</h3>
+                    <span class="plot-card__term">12 mo</span>
+                  </div>
+                  <p class="plot-card__place">
+                    Ca&ntilde;uelas, Argentina &middot; <span>21.5 ha</span>
+                  </p>
+
+                  <div class="plot-card__fundtop">
+                    <span class="plot-card__raised">$78,000 <em>of $78,000</em></span>
+                    <span class="plot-card__pct plot-card__pct--closed">Fully funded</span>
+                  </div>
+                  <span class="pc__track"
+                    ><span class="pc__fill pc__fill--closed" data-fill="100"></span
+                  ></span>
+
+                  <dl class="plot-card__facts">
+                    <div>
+                      <dt>Target net</dt>
+                      <dd class="is-key">10.6%</dd>
+                    </div>
+                    <div>
+                      <dt>Floor</dt>
+                      <dd>$232/t</dd>
+                    </div>
+                    <div>
+                      <dt>Insured</dt>
+                      <dd class="is-land">80%</dd>
+                    </div>
+                  </dl>
+
+                  <div class="plot-card__cta">
+                    <a class="btn btn-ghost btn-sm" href="plot-detail.html"
+                      >Read field reports<i
+                        class="btn__icon ri-arrow-right-line"
+                        aria-hidden="true"
+                      ></i
+                    ></a>
+                  </div>
+
+                  <div class="plot-card__foot">
+                    <span class="pc__grower">
+                      <span class="pc__av" aria-hidden="true">DF</span>
+                      <span class="pc__who"><b>Diego Ferr&aacute;n</b></span>
+                    </span>
+                    <span class="plot-card__min"><b>Closed</b>to new funding</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Risk ============================================================ -->
+      <section class="section section--field" id="risk">
+        <div class="container">
+          <div class="row risk" id="riskBlock">
+            <div class="col-12 col-xl-7">
+              <div class="sec-head">
+                <div class="sec-head__index">
+                  <img
+                    class="sec-head__mark"
+                    src="assets/img/brand/sec-mark-light.png"
+                    alt=""
+                    aria-hidden="true"
+                  >
+                  <span class="sec-head__rule"></span>
+                </div>
+                <div class="sec-head__body">
+                  <span class="eyebrow">Returns &amp; risk</span>
+                  <h2>Four things stand between a bad season and your principal.</h2>
+                  <p>
+                    None of them is a guarantee. Here is exactly what each one does, and where it
+                    stops.
+                  </p>
+                </div>
+              </div>
+
+              <div class="risk__list">
+                <div class="risk__item">
+                  <span class="risk__icon" aria-hidden="true"
+                    ><i class="ri-shield-check-line" aria-hidden="true"></i
+                  ></span>
+                  <div>
+                    <h3>A buyer signs before you do</h3>
+                    <p>
+                      Every plot carries an offtake agreement with a floor price agreed before the
+                      listing opens. That removes most price risk &mdash; not yield risk.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="risk__item">
+                  <span class="risk__icon" aria-hidden="true"
+                    ><i class="ri-bank-card-line" aria-hidden="true"></i
+                  ></span>
+                  <div>
+                    <h3>Crop insurance on 80% of principal</h3>
+                    <p>
+                      Multi-peril cover against drought, flood, hail and named pests. You carry the
+                      other 20%, and it never covers the margin you were expecting.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="risk__item">
+                  <span class="risk__icon" aria-hidden="true"
+                    ><i class="ri-user-line" aria-hidden="true"></i
+                  ></span>
+                  <div>
+                    <h3>The grower has their own money in it</h3>
+                    <p>
+                      Every grower funds 10&ndash;20% of their own plot alongside you, on the same
+                      terms and the same payout order.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="risk__item">
+                  <span class="risk__icon" aria-hidden="true"
+                    ><i class="ri-lock-line" aria-hidden="true"></i
+                  ></span>
+                  <div>
+                    <h3>Escrow until the target is hit</h3>
+                    <p>
+                      Held in a segregated account and released against verified season costs only.
+                      If a plot never funds, you get everything back.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-xl-5">
+              <div class="risk__media">
+                <div class="risk__fill" aria-hidden="true"></div>
+                <!-- optional photo — 404s away to the drawn panel -->
+                <img
+                  class="risk__photo"
+                  id="riskPhoto"
+                  alt=""
+                  aria-hidden="true"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/img/risk-field.jpg"
+                >
+                <div class="risk__note">
+                  <b>What none of this covers</b>
+                  <p>
+                    A poor harvest that still produces a crop. The uninsured 20% and any margin.
+                    Late seasons &mdash; two of our 41 ran over term. Buyer default, and currency
+                    movement.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About =========================================================== -->
+      <section class="section section--canvas" id="about">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-dark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">About Furrow</span>
+              <h2>Who is making these promises.</h2>
+              <p>
+                Everything above only means something if you know who holds the money and who signs
+                off on a plot before it is listed.
+              </p>
+            </div>
+          </div>
+
+          <div class="row about" id="aboutBlock">
+            <div class="col-12 col-lg-5">
+              <div class="about__media">
+                <!-- optional photo — 404s away to the drawn panel -->
+                <img
+                  class="about__photo"
+                  id="aboutPhoto"
+                  alt=""
+                  aria-hidden="true"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/img/about-team.jpg"
+                >
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-7">
+              <div class="about__body">
+                <p class="about__lede">
+                  We started in 2021 with four plots in Nakuru County and one constraint: no listing
+                  goes live without a buyer already signed.
+                </p>
+
+                <p>
+                  It came from watching the alternative. Growers with good land were borrowing at
+                  24% against a crop they had not planted, then selling into whatever price harvest
+                  happened to offer.
+                </p>
+
+                <p>
+                  So we do the unglamorous part first: soil samples, water rights, three seasons of
+                  history. Only then does a listing open, which is why we source far more plots than
+                  we publish.
+                </p>
+
+                <div class="tline">
+                  <div class="tline__item">
+                    <span class="tline__year">2021</span>
+                    <h3>Four plots, one county</h3>
+                    <p>Founded in Nairobi. First season funded by 63 investors.</p>
+                  </div>
+                  <div class="tline__item">
+                    <span class="tline__year">2023</span>
+                    <h3>Offtake network</h3>
+                    <p>Standing agreements with 14 mills and processors.</p>
+                  </div>
+                  <div class="tline__item tline__item--now">
+                    <span class="tline__year">2026</span>
+                    <h3>Eleven countries</h3>
+                    <p>19 field officers. 14 plots open this season.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 g-xl-0 arrange">
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="arrange__cell">
+                <div class="arrange__inner">
+                  <span class="arrange__icon"><i class="ri-lock-line" aria-hidden="true"></i></span>
+                  <dl class="arrange__pair">
+                    <dt>Before funding</dt>
+                    <dd>Segregated escrow</dd>
+                  </dl>
+                  <p>Held by a licensed third party, not by Furrow.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="arrange__cell arrange__cell--lift">
+                <div class="arrange__inner">
+                  <span class="arrange__icon"
+                    ><i class="ri-user-follow-line" aria-hidden="true"></i
+                  ></span>
+                  <dl class="arrange__pair">
+                    <dt>Verification</dt>
+                    <dd>19 field officers</dd>
+                  </dl>
+                  <p>Salaried, not commissioned &mdash; they are not paid to list plots.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="arrange__cell">
+                <div class="arrange__inner">
+                  <span class="arrange__icon"
+                    ><i class="ri-file-check-line" aria-hidden="true"></i
+                  ></span>
+                  <dl class="arrange__pair">
+                    <dt>Audit</dt>
+                    <dd>Annual, independent</dd>
+                  </dl>
+                  <p>Escrow flows and season records reviewed every year.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-3">
+              <div class="arrange__cell arrange__cell--solid">
+                <div class="arrange__inner">
+                  <span class="arrange__icon"
+                    ><i class="ri-percent-line" aria-hidden="true"></i
+                  ></span>
+                  <dl class="arrange__pair">
+                    <dt>Our revenue</dt>
+                    <dd>12% of profit</dd>
+                  </dl>
+                  <p>No entry fee, no management fee. A flat season pays us nothing.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fee model ======================================================= -->
+      <section class="section section--paper" id="fees">
+        <div class="container">
+          <div class="sec-head sec-head--center">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-dark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">The fee model</span>
+              <h2>Everything the crop returns, divided three ways.</h2>
+              <p>No entry fee, no management fee, no annual charge. Only the last block is ours.</p>
+            </div>
+          </div>
+
+          <div data-calc>
+            <div class="setup">
+              <span class="setup__txt">If I put</span>
+              <span class="stepper">
+                <button type="button" data-step="-250" aria-label="Decrease amount">&minus;</button>
+                <output data-out="amount">$2,500</output>
+                <button type="button" data-step="250" aria-label="Increase amount">+</button>
+              </span>
+              <span class="setup__txt">into</span>
+              <div class="pick" data-pick>
+                <button
+                  class="pick__btn"
+                  type="button"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                >
+                  <span class="pick__val">Yellow maize</span>
+                  <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+                </button>
+                <ul class="pick__list" role="listbox" aria-label="Choose a plot" tabindex="-1">
+                  <li
+                    class="pick__opt"
+                    role="option"
+                    data-value="15.0"
+                    data-term="9"
+                    data-name="Yellow maize"
+                    aria-selected="true"
+                  >
+                    <span
+                      ><b>Yellow maize</b
+                      ><small>AV&ndash;0417 &middot; Nakuru County, Kenya</small></span
+                    >
+                    <span class="pick__num">15.0%</span>
+                  </li>
+                  <li
+                    class="pick__opt"
+                    role="option"
+                    data-value="13.0"
+                    data-term="11"
+                    data-name="Sesame"
+                    aria-selected="false"
+                  >
+                    <span><b>Sesame</b><small>AV&ndash;0431 &middot; Amreli, Gujarat</small></span>
+                    <span class="pick__num">13.0%</span>
+                  </li>
+                  <li
+                    class="pick__opt"
+                    role="option"
+                    data-value="16.8"
+                    data-term="16"
+                    data-name="Robusta coffee"
+                    aria-selected="false"
+                  >
+                    <span
+                      ><b>Robusta coffee</b
+                      ><small
+                        >AV&ndash;0428 &middot; L&acirc;m &#272;&#7891;ng, Vietnam</small
+                      ></span
+                    >
+                    <span class="pick__num">16.8%</span>
+                  </li>
+                  <li
+                    class="pick__opt"
+                    role="option"
+                    data-value="12.0"
+                    data-term="12"
+                    data-name="Hard red wheat"
+                    aria-selected="false"
+                  >
+                    <span
+                      ><b>Hard red wheat</b
+                      ><small>AV&ndash;0402 &middot; Ca&ntilde;uelas, Argentina</small></span
+                    >
+                    <span class="pick__num">12.0%</span>
+                  </li>
+                  <li
+                    class="pick__opt"
+                    role="option"
+                    data-value="14.2"
+                    data-term="10"
+                    data-name="Groundnut"
+                    aria-selected="false"
+                  >
+                    <span><b>Groundnut</b><small>AV&ndash;0396 &middot; Kano, Nigeria</small></span>
+                    <span class="pick__num">14.2%</span>
+                  </li>
+                  <li
+                    class="pick__opt"
+                    role="option"
+                    data-value="11.5"
+                    data-term="8"
+                    data-name="Soya"
+                    aria-selected="false"
+                  >
+                    <span
+                      ><b>Soya</b><small>AV&ndash;0388 &middot; Paran&aacute;, Brazil</small></span
+                    >
+                    <span class="pick__num">11.5%</span>
+                  </li>
+                  <li
+                    class="pick__opt"
+                    role="option"
+                    data-value="17.4"
+                    data-term="15"
+                    data-name="Cashew"
+                    aria-selected="false"
+                  >
+                    <span><b>Cashew</b><small>AV&ndash;0377 &middot; Kollam, India</small></span>
+                    <span class="pick__num">17.4%</span>
+                  </li>
+                </ul>
+              </div>
+              <span class="setup__txt" data-out="term">over 9 months&hellip;</span>
+            </div>
+
+            <div class="split">
+              <div class="split__head">
+                <span class="eyebrow">What the season returns in total</span>
+                <span class="split__whole"
+                  ><span data-out="whole">$2,875</span><em>at the contracted floor price</em></span
+                >
+              </div>
+
+              <div class="split__bar">
+                <i class="p" data-bar="principal"></i>
+                <i class="n" data-bar="net"></i>
+                <i class="f" data-bar="fee"></i>
+              </div>
+
+              <div class="row g-3 split__keys">
+                <div class="col-12 col-lg-4">
+                  <div class="split__key split__key--principal">
+                    <div class="split__key__top">
+                      <span class="split__key__name">Your principal</span>
+                      <img
+                        class="split__icon"
+                        src="assets/img/icons/fee-principal.png"
+                        alt=""
+                        aria-hidden="true"
+                      >
+                    </div>
+                    <span class="split__key__val" data-out="principal">$0</span>
+                    <p>Returned first, before any margin is split.</p>
+                  </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                  <div class="split__key split__key--margin">
+                    <div class="split__key__top">
+                      <span class="split__key__name">Your margin</span>
+                      <img
+                        class="split__icon"
+                        src="assets/img/icons/fee-margin.png"
+                        alt=""
+                        aria-hidden="true"
+                      >
+                    </div>
+                    <span class="split__key__val" data-out="net">$0</span>
+                    <p>88% of everything the crop earns above principal.</p>
+                  </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                  <div class="split__key split__key--fee">
+                    <div class="split__key__top">
+                      <span class="split__key__name">Our fee</span>
+                      <img
+                        class="split__icon"
+                        src="assets/img/icons/fee-fee.png"
+                        alt=""
+                        aria-hidden="true"
+                      >
+                    </div>
+                    <span class="split__key__val" data-out="fee">$0</span>
+                    <p>12% of the profit, and nothing at all if there isn't any.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="split__foot">
+                <p>
+                  <b>If the season fails on an insured peril</b> you would receive
+                  <b data-out="insured">$2,000</b> &mdash; 80% of principal, none of the margin, and
+                  we would earn nothing. That is the realistic downside, not a worst case.
+                </p>
+                <span class="split__total"
+                  ><span>Total back to you</span><b data-out="total">$2,830</b></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Growers ========================================================= -->
+      <section class="section section--field" id="growers">
+        <div class="container">
+          <div class="sec-head">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-light.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">From the field</span>
+              <h2>The other side of every plot.</h2>
+            </div>
+          </div>
+
+          <div class="row growers">
+            <div class="col-12 col-xl">
+              <div class="growers__left">
+                <div class="growers__quote">
+                  <i class="growers__qmark ri-double-quotes-l" aria-hidden="true"></i>
+                  <blockquote class="growers__text">
+                    The buyer is signed before I plant, and the working capital is in the account
+                    the week the plot funds. I still hold a fifth of the season myself, so we are
+                    both watching the same weather.
+                  </blockquote>
+                </div>
+
+                <div class="sign">
+                  <span class="sign__mark" aria-hidden="true">Joseph Mwangi</span>
+                  <span class="sign__meta"
+                    ><b>Joseph Mwangi</b>Nakuru County, Kenya &middot; 9 seasons</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-xl-auto">
+              <dl class="growers__figs">
+                <div class="growers__fig">
+                  <dt>Capital released</dt>
+                  <dd>On funding</dd>
+                </div>
+                <div class="growers__fig">
+                  <dt>Interest</dt>
+                  <dd>None</dd>
+                </div>
+                <div class="growers__fig">
+                  <dt>Own stake</dt>
+                  <dd>10&ndash;20%</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ ============================================================= -->
+      <section class="section section--paper" id="faq">
+        <div class="container">
+          <div class="sec-head sec-head--center">
+            <div class="sec-head__index">
+              <img
+                class="sec-head__mark"
+                src="assets/img/brand/sec-mark-dark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <span class="sec-head__rule"></span>
+            </div>
+            <div class="sec-head__body">
+              <span class="eyebrow">Questions people actually ask</span>
+              <h2>The awkward ones first.</h2>
+            </div>
+          </div>
+
+          <div class="accordion faq" id="faqAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq1"
+                  aria-expanded="false"
+                  aria-controls="faq1"
+                >
+                  Is this just a high-yield scheme with a farm photo on it?
+                  <span class="faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  <p>
+                    Fair question, and the numbers are the answer. Returns here are 9&ndash;16% over
+                    terms of 8 to 16 months, tied to a physical crop with a named buyer. There are
+                    no daily returns, no referral tiers, no compounding plans, and no way to
+                    withdraw before harvest. Two of our 41 closed plots paid late, and we publish
+                    that. Schemes that need new money to pay old money cannot afford to say any of
+                    this.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq2"
+                  aria-expanded="false"
+                  aria-controls="faq2"
+                >
+                  What happens if the crop fails completely?
+                  <span class="faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  <p>
+                    If the failure is caused by an insured peril &mdash; drought, flood, hail, a
+                    named pest &mdash; the policy pays roughly 80% of principal, and you lose the
+                    remaining 20% along with any expected margin. If the crop simply underperforms
+                    without triggering a peril, insurance does not pay, and your return is whatever
+                    the smaller harvest earns. That can be less than you put in.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq3"
+                  aria-expanded="false"
+                  aria-controls="faq3"
+                >
+                  Can I get my money out early?
+                  <span class="faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  <p>
+                    Not once a plot is funded and the season starts. The money is in seed,
+                    fertiliser, fuel and wages &mdash; there is nothing to liquidate mid-season.
+                    Before a plot reaches its funding target you can withdraw from escrow at any
+                    time, in full. Treat every commitment as locked for the stated term.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq4"
+                  aria-expanded="false"
+                  aria-controls="faq4"
+                >
+                  Do I own the land?
+                  <span class="faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  <p>
+                    No. You are funding one season's working costs on a working farm and taking a
+                    contractual share of that season's margin. You hold no title, no lease and no
+                    claim on the land itself. If land ownership is what you're after, this is the
+                    wrong product.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq5"
+                  aria-expanded="false"
+                  aria-controls="faq5"
+                >
+                  How do I know the grower is real and the field exists?
+                  <span class="faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  <p>
+                    Each plot page carries the parcel boundary and coordinates, the soil and water
+                    audit, the grower's identity documents and season history, and the signed
+                    offtake agreement with the buyer's name and floor price. Once funded, you get
+                    dated field photographs every month. Growers who miss two reports are removed
+                    from the platform.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq6"
+                  aria-expanded="false"
+                  aria-controls="faq6"
+                >
+                  What does Furrow earn if a season goes badly?
+                  <span class="faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  <p>
+                    Nothing. The 12% performance fee applies only to profit above principal. A plot
+                    that returns your money and no more pays us zero. A plot that loses money pays
+                    us zero. We carry the sourcing and audit cost on every listing regardless of how
+                    it ends.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PARTIAL: footer — shared by every page. See README.txt -->
+    <footer class="footer">
+      <!-- Watermark -->
+      <img class="footer__mark" src="assets/img/brand/footer-mark.png" alt="" aria-hidden="true">
+
+      <!-- 1 · Call to action -->
+      <div class="container">
+        <div class="row fcta">
+          <div class="col-12 col-lg">
+            <div class="fcta__eyebrow">
+              <span class="pill pill--live pill--onfield">
+                <span class="pill__dot"></span> 3 plots open
+              </span>
+              <span class="fcta__rule"></span>
+              <span class="eyebrow">Season 2026</span>
+            </div>
+            <h2>Read the audits before you commit a single dollar.</h2>
+            <p>
+              Every listing carries its soil and water report, the signed offtake terms and the
+              grower's full season history. Look at all three, then decide.
+            </p>
+          </div>
+
+          <div class="col-12 col-xl-auto col-lg-4">
+            <div class="fcta__side">
+              <div class="fcta__actions">
+                <a class="btn btn-sprout" href="plots.html">
+                  Browse open plots
+                  <i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i>
+                </a>
+                <a class="btn btn-outline-light" href="#how"
+                  >How it works<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+              <p class="fcta__fine">
+                <span>Minimum $250</span> <i></i> <span>No entry or management fees</span> <i></i>
+                <span>Capital at risk</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 · Directory -->
+      <div class="container">
+        <div class="row fmain">
+          <div class="col-12 col-lg-5 fmain__col fbrand">
+            <a class="brand" href="index.html" aria-label="Furrow — home">
+              <img
+                class="brand__mark"
+                src="assets/img/brand/brand-mark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <img
+                class="brand__logo"
+                src="assets/img/brand/logo-furrow.png"
+                alt="Furrow"
+                width="301"
+                height="58"
+              >
+            </a>
+
+            <p>
+              Retail investors funding single working farm plots, one crop and one season at a time.
+              Operating since 2021 across eleven countries.
+            </p>
+
+            <div class="falert">
+              <div class="falert__field">
+                <i class="falert__icon ri-mail-line" aria-hidden="true"></i>
+                <label class="visually-hidden" for="alertMail"
+                  >Email address for season alerts</label
+                >
+                <input
+                  type="email"
+                  id="alertMail"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                >
+                <button class="falert__go" type="button" aria-label="Subscribe to season alerts">
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg fmain__col">
+            <h3>Invest</h3>
+            <ul>
+              <li>
+                <a href="plots.html">Open plots <span class="fmain__flag">14</span></a>
+              </li>
+              <li><a href="closed-seasons.html">Closed seasons</a></li>
+              <li><a href="#how">How it works</a></li>
+              <li><a href="#risk">Returns &amp; risk</a></li>
+              <li><a href="#fees">Fees</a></li>
+              <li><a href="track-record.html">Track record</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg fmain__col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="#about">About Furrow</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 · Base -->
+      <div class="container fbase">
+             <p>&copy; 2026,All rights reserved || Designed By<a href="https://www.linkedin.com/in/dev-nayem/">Developer Nayem.</a> </p>
+        <nav aria-label="Legal">
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="risk-statement.html">Risk statement</a>
+          <a href="complaints.html">Complaints</a>
+        </nav>
+        <span class="fbase__note"><i></i> Capital at risk</span>
+      </div>
+    </footer>
+    <!-- /PARTIAL: footer -->
+
+    <!-- Back to top ======================================================= -->
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+      <i class="ri-arrow-up-line" aria-hidden="true"></i>
+    </button>
+
+    <!-- Cookie notice ===================================================== -->
+    <div class="cookie" id="cookieBanner" role="region" aria-label="Cookie notice" hidden>
+      <div class="cookie__bar">
+        <i class="cookie__icon ri-shield-check-line" aria-hidden="true"></i>
+        <p class="cookie__text">
+          We use cookies to keep you signed in and to see which plots people open. Nothing here
+          identifies you to a grower or a buyer. <a href="cookies.html">Read the cookie policy</a>.
+        </p>
+        <div class="cookie__actions">
+          <button
+            class="btn btn-sm btn-ghost"
+            type="button"
+            data-cookie-toggle
+            aria-expanded="false"
+            aria-controls="cookiePrefs"
+          >
+            Choose
+            <i class="btn__icon ri-arrow-down-s-line" aria-hidden="true"></i>
+          </button>
+          <button class="btn btn-sm btn-ghost" type="button" data-cookie="reject">
+            Reject all
+            <i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i>
+          </button>
+          <button class="btn btn-sm btn-sprout" type="button" data-cookie="accept">
+            Accept all
+            <i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- expands in place rather than opening a second dialog -->
+      <div class="cookie__panel" id="cookiePrefs">
+        <div>
+          <div class="cookie__prefs">
+            <div class="cookie__cat">
+              <div>
+                <b>Necessary</b>
+                <small
+                  >Sign-in, escrow session and fraud checks. These cannot be switched off.</small
+                >
+              </div>
+              <button
+                class="cookie__switch"
+                type="button"
+                role="switch"
+                aria-checked="true"
+                disabled
+                aria-label="Necessary cookies, always on"
+              ></button>
+            </div>
+
+            <div class="cookie__cat">
+              <div>
+                <b>Analytics</b>
+                <small
+                  >Which plots get opened, and where people stop reading. Aggregated, never tied to
+                  your account.</small
+                >
+              </div>
+              <button
+                class="cookie__switch"
+                type="button"
+                role="switch"
+                aria-checked="true"
+                data-consent="analytics"
+                aria-label="Analytics cookies"
+              ></button>
+            </div>
+
+            <div class="cookie__cat">
+              <div>
+                <b>Marketing</b>
+                <small>Measures which adverts brought people to a plot listing.</small>
+              </div>
+              <button
+                class="cookie__switch"
+                type="button"
+                role="switch"
+                aria-checked="false"
+                data-consent="marketing"
+                aria-label="Marketing cookies"
+              ></button>
+            </div>
+
+            <div class="cookie__save">
+              <button class="btn btn-sm btn-field" type="button" data-cookie="save">
+                Save choices
+                <i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts: vendor first, then theme -->
+    <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"873af0e69d004b91b2c950371685c397","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>

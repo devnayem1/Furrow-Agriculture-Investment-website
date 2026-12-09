@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en">
+  
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="assets/img/brand/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
+    <meta name="theme-color" content="#16513a">
+    <title>Terms of use &mdash; Furrow</title>
+    <meta
+      name="description"
+      content="The agreement between you and Furrow when you open an account and commit money to a plot."
+    >
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&amp;family=Caveat:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    >
+
+    <!-- Styles: vendor first, then theme -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <!-- Preloader ========================================================= -->
+    <div class="preloader" id="preloader" role="status" aria-label="Loading">
+      <div class="preloader__inner">
+        <img
+          class="preloader__mark"
+          src="assets/img/brand/brand-mark.png"
+          alt=""
+          aria-hidden="true"
+        >
+        <span class="preloader__bar"><i></i></span>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- PARTIAL: header — shared by every page. See README.txt -->
+    <header class="site-header" id="siteHeader">
+      <!-- Tier 1 · live tape -->
+      <div class="header__rail">
+        <div class="container rail__inner">
+          <span class="rail__label">
+            <span class="rail__beacon" aria-hidden="true"></span>
+            Season 2026 board
+          </span>
+
+          <div class="tape" role="group" aria-label="Live plot activity">
+            <div class="tape__track">
+              <!-- set A -->
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0417</span
+                ><span class="tape__crop">Maize &middot; Nakuru</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>68%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0431</span
+                ><span class="tape__crop">Sesame &middot; Amreli</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>34%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0428</span
+                ><span class="tape__crop">Coffee &middot; L&acirc;m &#272;&#7891;ng</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>92%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html">
+                <span class="tape__id">AV&ndash;0402</span
+                ><span class="tape__crop">Wheat &middot; Ca&ntilde;uelas</span>
+                <span class="tape__val tape__val--soil">Growing &middot; month 4/12</span>
+              </a>
+              <a class="tape__item" href="plot-detail.html">
+                <span class="tape__id">AV&ndash;0388</span
+                ><span class="tape__crop">Groundnut &middot; Kano</span>
+                <span class="tape__val">Paid out 12.1% net</span>
+              </a>
+              <span class="tape__item">
+                <span class="tape__crop">Next payout</span>
+                <span class="tape__val tape__val--soil">AV&ndash;0396 &middot; in 18 days</span>
+              </span>
+
+              <!-- set B · duplicate, for a seamless loop (aria-hidden) -->
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0417</span
+                ><span class="tape__crop">Maize &middot; Nakuru</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>68%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0431</span
+                ><span class="tape__crop">Sesame &middot; Amreli</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>34%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0428</span
+                ><span class="tape__crop">Coffee &middot; L&acirc;m &#272;&#7891;ng</span>
+                <span class="tape__val"
+                  ><i class="ri-arrow-up-s-line" aria-hidden="true"></i>92%</span
+                >
+              </a>
+              <a class="tape__item" href="plots.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0402</span
+                ><span class="tape__crop">Wheat &middot; Ca&ntilde;uelas</span>
+                <span class="tape__val tape__val--soil">Growing &middot; month 4/12</span>
+              </a>
+              <a class="tape__item" href="plot-detail.html" aria-hidden="true" tabindex="-1">
+                <span class="tape__id">AV&ndash;0388</span
+                ><span class="tape__crop">Groundnut &middot; Kano</span>
+                <span class="tape__val">Paid out 12.1% net</span>
+              </a>
+              <span class="tape__item" aria-hidden="true">
+                <span class="tape__crop">Next payout</span>
+                <span class="tape__val tape__val--soil">AV&ndash;0396 &middot; in 18 days</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="rail__aside">
+            <a class="rail__link" href="track-record.html">Track record</a>
+
+            <div class="dropdown rail__menu">
+              <button
+                class="rail__link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false"
+                aria-label="Change currency"
+              >
+                <span data-currency-label>USD</span>
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <ul class="dropdown-menu rail__dropdown">
+                <li>
+                  <button class="rail__opt" type="button" data-currency="USD">
+                    USD &middot; US Dollar
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="EUR">
+                    EUR &middot; Euro
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="GBP">
+                    GBP &middot; Pound Sterling
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="KES">
+                    KES &middot; Kenyan Shilling
+                  </button>
+                </li>
+                <li>
+                  <button class="rail__opt" type="button" data-currency="INR">
+                    INR &middot; Indian Rupee
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <div class="dropdown rail__menu">
+              <button
+                class="rail__link dropdown-toggle"
+                type="button"
+                data-bs-toggle="dropdown"
+                data-bs-display="static"
+                aria-expanded="false"
+              >
+                Help
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end rail__dropdown">
+                <li><a class="rail__opt" href="index.html#faq">Frequently asked questions</a></li>
+                <li><a class="rail__opt" href="index.html#how">How it works</a></li>
+                <li><a class="rail__opt" href="index.html#risk">Returns &amp; risk</a></li>
+                <li><a class="rail__opt" href="index.html#fees">Fee model</a></li>
+                <li><a class="rail__opt" href="contact.html">Contact us</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier 2 · navbar -->
+      <div class="header__bar">
+        <nav class="navbar navbar-expand-xl" aria-label="Primary">
+          <div class="container">
+            <a class="navbar-brand brand" href="index.html" aria-label="Furrow — home">
+              <img
+                class="brand__mark"
+                src="assets/img/brand/brand-mark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <img
+                class="brand__logo"
+                src="assets/img/brand/logo-furrow.png"
+                alt="Furrow"
+                width="301"
+                height="58"
+              >
+            </a>
+
+            <div class="collapse navbar-collapse" id="primaryNav">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="plots.html"
+                    >Open plots <span class="nav__count">14</span></a
+                  >
+                </li>
+
+                <li class="nav-item dropdown">
+                  <button
+                    class="nav-link dropdown-toggle is-current"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    data-bs-display="static"
+                    aria-expanded="false"
+                  >
+                    Pages
+                    <i class="nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+                  </button>
+                  <div class="dropdown-menu nav__menu nav__panel nav__panel--pages">
+                    <div class="nav__col">
+                      <span class="nav__group">Site</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="plot-detail.html">Plot detail</a></li>
+                        <li><a class="nav__opt" href="track-record.html">Track record</a></li>
+                        <li><a class="nav__opt" href="closed-seasons.html">Closed seasons</a></li>
+                        <li><a class="nav__opt" href="blog-detail.html">Blog post</a></li>
+                        <li><a class="nav__opt" href="contact.html">Contact</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Account</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="signin.html">Sign in</a></li>
+                        <li><a class="nav__opt" href="signup.html">Sign up</a></li>
+                        <li><a class="nav__opt" href="forgot-password.html">Forgot password</a></li>
+                        <li><a class="nav__opt" href="reset-password.html">Reset password</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Legal</span>
+                      <ul class="nav__list">
+                        <li>
+                          <a class="nav__opt" href="terms.html" aria-current="page">Terms of use</a>
+                        </li>
+                        <li><a class="nav__opt" href="privacy.html">Privacy</a></li>
+                        <li><a class="nav__opt" href="cookies.html">Cookies</a></li>
+                        <li><a class="nav__opt" href="risk-statement.html">Risk statement</a></li>
+                        <li><a class="nav__opt" href="complaints.html">Complaints</a></li>
+                        <li><a class="nav__opt" href="404.html">404</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="blog.html">Blog</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                  <button
+                    class="nav-link dropdown-toggle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    data-bs-display="static"
+                    aria-expanded="false"
+                  >
+                    Dashboard
+                    <i class="nav__caret ri-arrow-down-s-line" aria-hidden="true"></i>
+                  </button>
+                  <div class="dropdown-menu nav__menu nav__panel nav__panel--dash">
+                    <div class="nav__col">
+                      <span class="nav__group">Money</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="dashboard.html">Overview</a></li>
+                        <li><a class="nav__opt" href="my-plots.html">My plots</a></li>
+                        <li><a class="nav__opt" href="plot-position.html">Plot position</a></li>
+                        <li><a class="nav__opt" href="invest.html">Invest</a></li>
+                        <li><a class="nav__opt" href="watchlist.html">Watchlist</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Wallet</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="transactions.html">Transactions</a></li>
+                        <li><a class="nav__opt" href="deposit.html">Deposit</a></li>
+                        <li><a class="nav__opt" href="withdraw.html">Withdraw</a></li>
+                        <li><a class="nav__opt" href="payment-methods.html">Payment methods</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Reports</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="field-reports.html">Field reports</a></li>
+                        <li><a class="nav__opt" href="statements.html">Statements &amp; tax</a></li>
+                      </ul>
+                      <span class="nav__group">Support</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="tickets.html">Support tickets</a></li>
+                        <li><a class="nav__opt" href="ticket.html">Ticket detail</a></li>
+                      </ul>
+                    </div>
+                    <div class="nav__col">
+                      <span class="nav__group">Account</span>
+                      <ul class="nav__list">
+                        <li><a class="nav__opt" href="profile.html">Profile</a></li>
+                        <li><a class="nav__opt" href="security.html">Security</a></li>
+                        <li><a class="nav__opt" href="kyc.html">Verification</a></li>
+                        <li><a class="nav__opt" href="notifications.html">Notifications</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="nav__mobile-actions">
+                <a class="btn btn-outline-light" href="signin.html"
+                  >Sign in<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+                <a class="btn btn-sprout" href="plots.html"
+                  >Browse open plots<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="bar__actions">
+              <a class="bar__signin" href="signin.html">Sign in</a>
+              <a class="btn btn-sprout btn-sm" href="plots.html"
+                >Browse open plots<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+              ></a>
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#primaryNav"
+                aria-controls="primaryNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+              </button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- /PARTIAL: header -->
+
+    <main id="main">
+      <section class="pmast">
+        <div class="container">
+          <span class="status">
+            <span class="status__state">
+              <i class="ri-shield-check-line" aria-hidden="true"></i>
+              Legal
+            </span>
+            <span class="status__when">Updated <b>12 Aug 2026</b></span>
+          </span>
+
+          <h1>Terms of use.</h1>
+          <p class="pmast__where">
+            The agreement between you and Furrow when you open an account and commit money to a
+            plot.
+          </p>
+
+          <div class="pmast__foot">
+            <nav class="crumbs" aria-label="Breadcrumb">
+              <a class="crumbs__home" href="index.html" aria-label="Home">
+                <i class="ri-home-4-line" aria-hidden="true"></i>
+              </a>
+              <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+              <b>Terms of use</b>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <div class="container pbody">
+        <div class="reader">
+          <aside class="toc">
+            <p class="toc__t">Documents</p>
+            <nav class="docnav" aria-label="Policies">
+              <a class="docnav__link is-on" href="terms.html" aria-current="page">
+                <i class="ri-file-check-line" aria-hidden="true"></i>
+                Terms of use
+              </a>
+              <a class="docnav__link" href="privacy.html">
+                <i class="ri-shield-check-line" aria-hidden="true"></i>
+                Privacy
+              </a>
+              <a class="docnav__link" href="cookies.html">
+                <i class="ri-list-check" aria-hidden="true"></i>
+                Cookies
+              </a>
+              <a class="docnav__link" href="risk-statement.html">
+                <i class="ri-information-line" aria-hidden="true"></i>
+                Risk statement
+              </a>
+              <a class="docnav__link" href="complaints.html">
+                <i class="ri-mail-line" aria-hidden="true"></i>
+                Complaints
+              </a>
+            </nav>
+
+            <p class="toc__t">On this page</p>
+            <ol>
+              <li><a href="#who">Who we are</a></li>
+              <li><a href="#account">Your account</a></li>
+              <li><a href="#committing">Committing to a plot</a></li>
+              <li><a href="#returns">Returns and settlement</a></li>
+              <li><a href="#ending">Closing your account</a></li>
+            </ol>
+          </aside>
+
+          <div class="doc">
+            <p class="doc__meta">
+              <span>Last updated <b>12 August 2026</b></span>
+              <i class="dot" aria-hidden="true"></i>
+              <span>Applies to all Furrow accounts</span>
+            </p>
+
+            <h2 id="who">1. Who we are</h2>
+
+            <p>
+              Furrow arranges funding for single working farm plots. We are not a bank, we do not
+              take deposits, and we are not an investment adviser. Nothing on this site is a
+              personal recommendation.
+            </p>
+
+            <p>
+              Money committed to a plot is working capital for that plot's season. It is not held on
+              deposit and is not covered by any deposit guarantee scheme.
+            </p>
+
+            <h2 id="account">2. Your account</h2>
+
+            <p>
+              You must be eighteen or older and able to enter a contract where you live. One person,
+              one account. You are responsible for keeping your sign-in details to yourself and for
+              everything done through your account.
+            </p>
+
+            <ul>
+              <li>Tell us within seven days if your details change.</li>
+              <li>We may ask for identity documents before a first withdrawal.</li>
+              <li>We may suspend an account we believe is being used by someone else.</li>
+            </ul>
+
+            <h2 id="committing">3. Committing to a plot</h2>
+
+            <p>
+              A commitment is final once the plot closes to funding. Before it closes you may
+              withdraw a commitment in full. After it closes, the money is with the grower and
+              cannot be returned early — that is the nature of a season.
+            </p>
+
+            <p>
+              Minimum commitment is <b>$250</b> per plot. We may cap what any one account commits to
+              any one plot.
+            </p>
+
+            <h2 id="returns">4. Returns and settlement</h2>
+
+            <p>
+              Returns are paid after the crop is sold and the buyer settles. Figures shown before
+              then are estimates built from the contracted floor price and the current field
+              reports. They are not guarantees and they move.
+            </p>
+
+            <p>
+              We take <b>12% of the margin</b> and nothing else. No entry fee, no management fee, no
+              annual charge. If a season returns nothing above principal, we are paid nothing.
+            </p>
+
+            <h2 id="ending">5. Closing your account</h2>
+
+            <p>
+              You can close your account once every plot you hold has settled. We can close an
+              account on thirty days' notice, or immediately where we are required to by law.
+            </p>
+
+            <div class="doc__note">
+              <i class="ri-information-line" aria-hidden="true"></i>
+              <p>
+                <b>This is template copy, not legal advice.</b> It is written to show the layout and
+                to give you a sensible starting structure. Replace every paragraph with wording from
+                your own lawyer before you take a single payment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- PARTIAL: footer — shared by every page. See README.txt -->
+    <footer class="footer">
+      <!-- Watermark -->
+      <img class="footer__mark" src="assets/img/brand/footer-mark.png" alt="" aria-hidden="true">
+
+      <!-- 1 · Call to action -->
+      <div class="container">
+        <div class="row fcta">
+          <div class="col-12 col-lg">
+            <div class="fcta__eyebrow">
+              <span class="pill pill--live pill--onfield">
+                <span class="pill__dot"></span> 3 plots open
+              </span>
+              <span class="fcta__rule"></span>
+              <span class="eyebrow">Season 2026</span>
+            </div>
+            <h2>Read the audits before you commit a single dollar.</h2>
+            <p>
+              Every listing carries its soil and water report, the signed offtake terms and the
+              grower's full season history. Look at all three, then decide.
+            </p>
+          </div>
+
+          <div class="col-12 col-xl-auto col-lg-4">
+            <div class="fcta__side">
+              <div class="fcta__actions">
+                <a class="btn btn-sprout" href="plots.html">
+                  Browse open plots
+                  <i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i>
+                </a>
+                <a class="btn btn-outline-light" href="index.html#how"
+                  >How it works<i class="btn__icon ri-arrow-right-line" aria-hidden="true"></i
+                ></a>
+              </div>
+              <p class="fcta__fine">
+                <span>Minimum $250</span> <i></i> <span>No entry or management fees</span> <i></i>
+                <span>Capital at risk</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 · Directory -->
+      <div class="container">
+        <div class="row fmain">
+          <div class="col-12 col-lg-5 fmain__col fbrand">
+            <a class="brand" href="index.html" aria-label="Furrow — home">
+              <img
+                class="brand__mark"
+                src="assets/img/brand/brand-mark.png"
+                alt=""
+                aria-hidden="true"
+              >
+              <img
+                class="brand__logo"
+                src="assets/img/brand/logo-furrow.png"
+                alt="Furrow"
+                width="301"
+                height="58"
+              >
+            </a>
+
+            <p>
+              Retail investors funding single working farm plots, one crop and one season at a time.
+              Operating since 2021 across eleven countries.
+            </p>
+
+            <div class="falert">
+              <div class="falert__field">
+                <i class="falert__icon ri-mail-line" aria-hidden="true"></i>
+                <label class="visually-hidden" for="alertMail"
+                  >Email address for season alerts</label
+                >
+                <input
+                  type="email"
+                  id="alertMail"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                >
+                <button class="falert__go" type="button" aria-label="Subscribe to season alerts">
+                  <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg fmain__col">
+            <h3>Invest</h3>
+            <ul>
+              <li>
+                <a href="plots.html">Open plots <span class="fmain__flag">14</span></a>
+              </li>
+              <li><a href="closed-seasons.html">Closed seasons</a></li>
+              <li><a href="index.html#how">How it works</a></li>
+              <li><a href="index.html#risk">Returns &amp; risk</a></li>
+              <li><a href="index.html#fees">Fees</a></li>
+              <li><a href="track-record.html">Track record</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg fmain__col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="index.html#about">About Furrow</a></li>
+              <li><a href="index.html#faq">FAQ</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 · Base -->
+      <div class="container fbase">
+          <p>&copy; 2026,All rights reserved || Designed By<a href="https://www.linkedin.com/in/dev-nayem/">Developer Nayem.</a> </p>
+        <nav aria-label="Legal">
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="risk-statement.html">Risk statement</a>
+          <a href="complaints.html">Complaints</a>
+        </nav>
+        <span class="fbase__note"><i></i> Capital at risk</span>
+      </div>
+    </footer>
+    <!-- /PARTIAL: footer -->
+
+    <!-- Back to top ======================================================= -->
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+      <i class="ri-arrow-up-line" aria-hidden="true"></i>
+    </button>
+
+    <!-- Scripts: vendor first, then theme -->
+    <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"873af0e69d004b91b2c950371685c397","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>
